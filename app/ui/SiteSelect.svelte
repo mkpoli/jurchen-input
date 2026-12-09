@@ -8,6 +8,7 @@
 
   const uid = $props.id()
   const SITES = [
+    { id: 'atlas', href: 'https://glyphatlas.org/', logo: '/sites/glyph-atlas.svg', name: 'Glyph Atlas' },
     { id: 'tangut', href: 'https://tangut.mkpo.li/', logo: '/sites/tangut.svg', name: 'Tangut Input' },
     { id: 'jurchen', href: '/', logo: '/favicon.svg', name: 'Jurchen Input' },
     { id: 'han', href: 'https://han.mkpo.li/', logo: '/sites/han.svg', name: 'Han Input' },
