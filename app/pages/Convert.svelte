@@ -1,7 +1,7 @@
 <script>
   // Convert: text stored in an older font's Private Use codes, turned into Unicode 18, and back. Codes
   // with no known character stay in the result and are listed.
-  import { analyze, fromBabelStone, fromZhonghuaZiku, toBabelStone, toUnicode, toZhonghuaZiku } from '../../src/index.js'
+  import { analyze, fromBabelStone, fromZhonghuaZiku, toBabelStone, toUnicode, toZhonghuaZiku, unresolvedCase } from '../../src/index.js'
   import { codePoint } from '../lib/script.js'
   import { route, setQuery } from '../lib/route.svelte.js'
   import { autofocus } from '../lib/ui.svelte.js'
@@ -26,6 +26,17 @@
     return [...new Set(output.match(/[\u{18E00}-\u{19191}\u{191A0}-\u{191D2}]|[\uE000-\uF8FF\u{F0000}-\u{10FFFD}]/gu) ?? [])].filter(char => read(char) === char)
   })
   const needsFont = $derived(babelstone && !font && found.fontSpecific.length > 0)
+
+  /** @param {string} char */
+  function leftNote(char) {
+    const info = unresolvedCase(char)
+    if (!info) return ''
+    const codes = info.candidates.map(cp => codePoint(String.fromCodePoint(cp))).join(' / ')
+    if (info.reason === 'ambiguous') return t('convert.left.ambiguous', { codes })
+    if (info.reason === 'font-specific') return t('convert.left.fontSpecific', { codes })
+    if (info.reason === 'miswriting') return t('convert.left.miswriting', { codes })
+    return t('convert.left.unmapped')
+  }
 
   const scripted = $derived(direction === 'unicode')
 </script>
@@ -86,7 +97,12 @@
     {#if left.length}
       <section class="ui-section" aria-label={t('convert.left')}>
         <div class="ui-section-head"><h2 class="ui-label">{t('convert.left')}</h2><span class="ui-count">{left.length}</span></div>
-        <p class="codes ui-mono">{left.map(codePoint).join(' ')}</p>
+        <ul class="codes">
+          {#each left as char (char)}
+            {@const note = leftNote(char)}
+            <li><span class="ui-mono">{codePoint(char)}</span>{#if note}<span class="code-note">{note}</span>{/if}</li>
+          {/each}
+        </ul>
         <p class="ui-hint">{t('convert.leftHint')}</p>
       </section>
     {/if}
@@ -106,5 +122,7 @@
   .out{display:block;min-block-size:64px;padding:var(--ui-space-md) var(--ui-space-lg);border:1px solid var(--ui-color-border);border-radius:var(--ui-radius-md);background:var(--ui-color-surface);overflow-wrap:anywhere;white-space:pre-wrap}
   .out.ui-script{font-size:30px;line-height:1.4}
   .tools{display:flex;flex-wrap:wrap;gap:var(--ui-space-xs)}
-  .codes{font-size:var(--ui-text-sm);overflow-wrap:anywhere}
+  .codes{display:grid;gap:var(--ui-space-xs);margin:0;padding:0;list-style:none;font-size:var(--ui-text-sm);overflow-wrap:anywhere}
+  .codes li{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--ui-space-xs) var(--ui-space-sm)}
+  .code-note{color:var(--ui-color-muted)}
 </style>

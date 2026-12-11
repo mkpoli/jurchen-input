@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'bun:test'
 import { readFileSync } from 'node:fs'
-import { analyze, fromBabelStone, fromZhonghuaZiku, stripVariants, toBabelStone, toUnicode, toZhonghuaZiku } from '../src/index.js'
+import { analyze, fromBabelStone, fromZhonghuaZiku, stripVariants, toBabelStone, toUnicode, toZhonghuaZiku, unresolvedCase } from '../src/index.js'
 
 const rows = readFileSync('data/encodings/legacy-map.tsv', 'utf8').trim().split('\n').slice(1).map(line => line.split('\t'))
 const ch = (/** @type {string} */ hex) => String.fromCodePoint(parseInt(hex, 16))
@@ -17,9 +17,21 @@ describe('reading older encodings', () => {
     expect(fromBabelStone('abc 漢字 ')).toBe('abc 漢字 ')
     expect(fromZhonghuaZiku('abc 漢字 \u{F0000}')).toBe('abc 漢字 \u{F0000}')
   })
-  test('codes with no known character stay', () => {
-    for (const code of ['E0DC', 'E686', 'E6F2', 'E6F3']) expect(fromBabelStone(ch(code))).toBe(ch(code))
-    expect(fromZhonghuaZiku('\u{F1E65}')).toBe('\u{F1E65}')
+  test('resolved BabelStone codes convert to their attested Unicode 18 characters', () => {
+    expect(fromBabelStone(ch('E0DC'))).toBe(ch('18E8C'))
+    expect(fromBabelStone(ch('E686'))).toBe(ch('18F63'))
+    expect(fromBabelStone(ch('E6F2'))).toBe(ch('18FC7'))
+  })
+  test('codes with no single character stay and report their unresolved case', () => {
+    for (const code of ['E63B', 'E6F3']) expect(fromBabelStone(ch(code))).toBe(ch(code))
+    for (const code of ['F1D52', 'F1E65']) expect(fromZhonghuaZiku(ch(code))).toBe(ch(code))
+    expect(unresolvedCase(ch('E63B'))).toEqual({ encoding: 'babelstone', reason: 'miswriting', candidates: [0x18E79] })
+    expect(unresolvedCase(ch('E6F3'))).toEqual({ encoding: 'babelstone', reason: 'unmapped', candidates: [] })
+    expect(unresolvedCase(ch('E6F4'))).toEqual({ encoding: 'babelstone', reason: 'font-specific', candidates: [0x18F70, 0x1905C] })
+    expect(unresolvedCase(ch('F1D52'))).toEqual({ encoding: 'zhzk', reason: 'ambiguous', candidates: [0x18E99, 0x18EA6] })
+    expect(unresolvedCase(ch('F1E65'))).toEqual({ encoding: 'zhzk', reason: 'ambiguous', candidates: [0x18F41, 0x18F87] })
+    expect(unresolvedCase(ch('E0DC'))).toBeNull()
+    expect(unresolvedCase('')).toBeNull()
   })
   test('U+E6F4 needs its font', () => {
     expect(fromBabelStone('')).toBe('')

@@ -1,6 +1,8 @@
 // Convert Jurchen text between Unicode 18 and the Private Use encodings it was stored in before.
 // Text that is not Jurchen passes through unchanged, and so does any code with no known character.
-import { BABELSTONE, BABELSTONE_BY_FONT, ZHONGHUA_ZIKU } from './legacy-map.js'
+import { BABELSTONE, BABELSTONE_BY_FONT, UNRESOLVED, ZHONGHUA_ZIKU } from './legacy-map.js'
+
+/** @typedef {import('./legacy-map.js').UnresolvedEntry} UnresolvedCase */
 
 /** @typedef {'toyo' | 'tianyige'} BabelStoneFont */
 /** @typedef {{ font?: BabelStoneFont }} BabelStoneOptions */
@@ -94,6 +96,17 @@ export const toZhonghuaZiku = text => write(text, TO_ZHZK)
 
 /** Remove Alari's variant selectors, leaving the base characters. @param {string} text */
 export const stripVariants = text => text.replace(/([\u{18E00}-\u{19191}])[︀-︄]/gu, '$1')
+
+/**
+ * Why a known legacy Private Use code point stays unconverted, or null if it is not in the tables.
+ * @param {string} char
+ * @returns {UnresolvedCase | null}
+ */
+export function unresolvedCase(char) {
+  const code = char.codePointAt(0)
+  if (code === undefined) return null
+  return UNRESOLVED[code] ?? null
+}
 
 /**
  * Count what a text is written with, and list the Private Use characters it cannot read.
