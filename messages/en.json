@@ -308,5 +308,8 @@
   "syllables.counts": "{charted} charted · {consonants} read r · {longer} of two syllables or more",
   "syllables.note": "The split into initial and rime is this site's, with Jin Qizong's spellings kept.",
   "about.originTitle": "Character origins",
-  "about.origin": "Cards show what a cited source says of a named character. Where a source prints no code point, the link to one was made here."
+  "about.origin": "Cards show what a cited source says of a named character. Where a source prints no code point, the link to one was made here.",
+  "notFound.title": "Page not found",
+  "notFound.body": "No page exists at this address.",
+  "notFound.home": "Go to Find"
 }

@@ -1,6 +1,7 @@
 // Where the reader is: the page in the path, the open character in `?c=` (its code points in hex),
 // and the page's own query in `?q=`. Every state worth sharing is in the address.
 import { fromParam, toParam } from './script.js'
+import { pageOf } from './seo.js'
 
 // Each page's name and one-line hint are message keys. One box takes anything and stands before the
 // bar; the finders behind it are grouped by what the reader already has: a shape or a sound.
@@ -41,12 +42,11 @@ export const PAGES = [PRIMARY, ...GROUPS.flatMap(group => /** @type {PageEntry[]
 
 /** @typedef {PageEntry['path'] | 'about'} Page */
 
-/** @returns {{ page: Page, q: string, c: string }} */
+/** @returns {{ page: Page | null, path: string, q: string, c: string }} */
 function read() {
-  const path = location.pathname.replace(/^\/+|\/+$/g, '')
-  const page = /** @type {Page} */ ([...PAGES.map(p => p.path), 'about'].includes(path) ? path : '')
+  const page = /** @type {Page | null} */ (pageOf(location.pathname))
   const params = new URLSearchParams(location.search)
-  return { page, q: params.get('q') ?? '', c: fromParam(params.get('c') ?? '') }
+  return { page, path: location.pathname, q: params.get('q') ?? '', c: fromParam(params.get('c') ?? '') }
 }
 
 export const route = $state(read())
@@ -63,23 +63,26 @@ function href(next) {
 /** Go to another page; the open character stays open. @param {Page} page */
 export function go(page) {
   if (page === route.page) return
+  const next = { page, q: '', c: route.c }
   route.page = page
+  route.path = `/${page}`
   route.q = ''
-  history.pushState(null, '', href(route))
+  history.pushState(null, '', href(next))
   scrollTo(0, 0)
 }
 
 /** Open a character in the card. @param {string} char */
 export function open(char) {
-  if (route.c === char) return
+  if (route.c === char || route.page === null) return
   route.c = char
-  history.replaceState(null, '', href(route))
+  history.replaceState(null, '', href({ page: route.page, q: route.q, c: route.c }))
 }
 
 /** Keep the page's query in the address without adding to history. @param {string} q */
 export function setQuery(q) {
+  if (route.page === null) return
   route.q = q
-  history.replaceState(null, '', href(route))
+  history.replaceState(null, '', href({ page: route.page, q: route.q, c: route.c }))
 }
 
 /** A link to a page with a character open. @param {Page} page @param {string} [c] @param {string} [q] */

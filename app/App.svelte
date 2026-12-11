@@ -25,6 +25,7 @@
   import Transcribe from './pages/Transcribe.svelte'
   import Khitan from './pages/Khitan.svelte'
   import About from './pages/About.svelte'
+  import NotFound from './pages/NotFound.svelte'
 
   load()
   applyTheme()
@@ -33,7 +34,7 @@
   // whatever the reader had closed.
   const reloaded = /** @type {PerformanceNavigationTiming | undefined} */ (performance.getEntriesByType('navigation')[0])?.type === 'reload'
   if (route.c && route.page === '' && !route.q && !reloaded && matchMedia('(max-width: 900px)').matches) ui.sheet = true
-  const full = $derived(route.page === 'about' || route.page === 'codes' || route.page === 'khitan')
+  const full = $derived(route.page === 'about' || route.page === 'codes' || route.page === 'khitan' || route.page === null)
 
   /** @type {HTMLElement | null} */
   let settingsTrigger = $state(null)
@@ -182,13 +183,13 @@
     </div>
   </header>
 
-  <Writing />
+  {#if route.page !== null}<Writing />{/if}
 
   {#if db.status === 'failed'}
     <p class="fault">{t('app.failed')}</p>
   {:else}
     <div class="body" class:full={full}>
-      <main class="finder" aria-label={t(PAGES.find(p => p.path === route.page)?.label ?? 'nav.sources')}>
+      <main class="finder" aria-label={t(route.page === null ? 'notFound.title' : (PAGES.find(p => p.path === route.page)?.label ?? 'nav.sources'))}>
         {#if route.page === ''}<Find />
         {:else if route.page === 'strokes'}<Strokes />
         {:else if route.page === 'reading'}<Reading />
@@ -199,8 +200,9 @@
         {:else if route.page === 'convert'}<Convert />
         {:else if route.page === 'syllables'}<Syllables />
         {:else if route.page === 'khitan'}<Khitan />
-        {:else}<About />{/if}
-        {#if route.page !== 'about' && route.page !== 'khitan'}
+        {:else if route.page === 'about'}<About />
+        {:else}<NotFound />{/if}
+        {#if route.page !== 'about' && route.page !== 'khitan' && route.page !== null}
           <footer class="foot ui-hint">
             †
             <a href="/about" title={t('nav.sources.hint')} onclick={event => nav(event, 'about')}>{t('nav.sources')}</a>
@@ -221,7 +223,7 @@
         aria-current={route.page === page.path ? 'page' : undefined}
         onclick={event => nav(event, page.path)}>{t(page.label)}</a>
     {/each}
-    <button class="more" class:on={EXTRAS.has(route.page) || route.page === 'about'} type="button" bind:this={moreButton}
+    <button class="more" class:on={(route.page !== null && EXTRAS.has(route.page)) || route.page === 'about'} type="button" bind:this={moreButton}
       aria-expanded={menu} aria-haspopup="dialog" onclick={() => { menu = true }}>{t('nav.more')}</button>
   </nav>
 

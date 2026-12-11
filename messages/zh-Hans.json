@@ -308,5 +308,8 @@
   "syllables.counts": "{charted}字已入表 · {consonants}字读作r · {longer}字为双音节或多音节",
   "syllables.note": "声母、韵母由本站划分，拼写沿用金启孮的记法。",
   "about.originTitle": "字源",
-  "about.origin": "卡片列出所引文献对具体字形的说明。若原文未标注码位，字形与码位的对应关系由本站补配。"
+  "about.origin": "卡片列出所引文献对具体字形的说明。若原文未标注码位，字形与码位的对应关系由本站补配。",
+  "notFound.title": "找不到页面",
+  "notFound.body": "此地址没有对应的页面。",
+  "notFound.home": "返回查找"
 }

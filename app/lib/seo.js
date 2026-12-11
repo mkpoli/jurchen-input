@@ -70,13 +70,12 @@ export function seoOf(page) {
 }
 
 /**
- * Put a page's title, description and canonical address into the document.
- * @param {string} page
+ * Put a page's title, description and canonical address into the document,
+ * or mark an unknown address as noindex with no canonical address.
+ * @param {string | null} page
  */
 export function applySeo(page) {
   if (typeof document === 'undefined') return
-  const { title, description, url } = seoOf(page)
-  document.title = title
   /** @param {string} selector @param {string} value @param {string} [attribute] @param {() => HTMLElement} [create] */
   const set = (selector, value, attribute = 'content', create) => {
     let element = document.head.querySelector(selector)
@@ -86,6 +85,19 @@ export function applySeo(page) {
     }
     element?.setAttribute(attribute, value)
   }
+  if (page === null) {
+    document.title = SITE.name
+    set('meta[name="robots"]', 'noindex, nofollow', 'content', () => {
+      const meta = document.createElement('meta')
+      meta.setAttribute('name', 'robots')
+      return meta
+    })
+    document.head.querySelector('link[rel="canonical"]')?.remove()
+    document.head.querySelector('meta[property="og:url"]')?.remove()
+    return
+  }
+  const { title, description, url } = seoOf(page)
+  document.title = title
   document.head.querySelector('meta[name="robots"]')?.remove()
   set('meta[name="description"]', description)
   set('link[rel="canonical"]', url, 'href', () => {
