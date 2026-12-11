@@ -57,10 +57,22 @@ describe('page SEO', () => {
     })
     Object.defineProperty(globalThis, 'document', { value: doc, configurable: true, writable: true })
     try {
+      applySeo(null)
+      expect(doc.title).toBe(SITE.name)
+      expect(nodes.filter(n => n.attrs.name === 'robots').map(n => n.attrs.content)).toEqual(['noindex, nofollow'])
+      expect(nodes.some(n => n.attrs.rel === 'canonical')).toBe(false)
+      expect(nodes.some(n => n.attrs.property === 'og:url')).toBe(false)
+
       applySeo('radicals')
       expect(nodes.some(n => n.attrs.name === 'robots')).toBe(false)
       expect(nodes.find(n => n.attrs.rel === 'canonical')?.attrs.href).toBe('https://jurchen.mkpo.li/radicals')
       expect(nodes.find(n => n.attrs.property === 'og:url')?.attrs.content).toBe('https://jurchen.mkpo.li/radicals')
+
+      applySeo(null)
+      expect(doc.title).toBe(SITE.name)
+      expect(nodes.find(n => n.attrs.name === 'robots')?.attrs.content).toBe('noindex, nofollow')
+      expect(nodes.some(n => n.attrs.rel === 'canonical')).toBe(false)
+      expect(nodes.some(n => n.attrs.property === 'og:url')).toBe(false)
     } finally {
       Object.defineProperty(globalThis, 'document', { value: prev, configurable: true, writable: true })
     }

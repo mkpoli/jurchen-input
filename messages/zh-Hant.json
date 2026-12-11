@@ -308,5 +308,8 @@
   "syllables.counts": "已列入表中{charted}字 · 讀作r的{consonants}字 · 兩音節以上的{longer}字",
   "syllables.note": "聲母、韻母由本站劃分，拼寫沿用金啟孮的形式。",
   "about.originTitle": "字源",
-  "about.origin": "字卡呈現所引文獻對各字的說明。文獻未標明碼位者，由本站將字形對應至碼位。"
+  "about.origin": "字卡呈現所引文獻對各字的說明。文獻未標明碼位者，由本站將字形對應至碼位。",
+  "notFound.title": "找不到頁面",
+  "notFound.body": "此網址沒有對應的頁面。",
+  "notFound.home": "返回查找"
 }
