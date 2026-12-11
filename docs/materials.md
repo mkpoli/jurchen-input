@@ -77,11 +77,11 @@ Manchu script. Only the 30 characters whose value Unicode records have one.
 `data/encodings/legacy-map.tsv` has one row for each Private Use code point and `characters.tsv` one row for each character. `SOURCES.txt` pins the digests of the PDFs and fonts.
 
 - **Zhonghua Ziku PUA** (U+F1C6E onward, the ZHZKCHIN-jurc font). 1,379 code points through N5207's Table 7 and N5261R's X-references. 1,377 name one character. Two are marked ambiguous: U+F1D52 stands for X-0231 and X-0232, listed under U+18E99 and U+18EA6, and U+F1E65 for X-0511, listed under both U+18F41 and U+18F87, which N5261R cross-references.
-- **BabelStone PUA** (U+E002 to U+E6FB, the four scan fonts, which West says share the code points of his private font). 780 code points. N5261R's Table 4 prints the fonts' glyphs as images, so each image is matched to its font's glyphs. 763 are matched at a similarity of 0.8 or more with one character each, and N5207's Table 6, which keeps many of the same glyphs as text, agrees on 759 of the 764 it can check.
-  - The other five (U+E282, U+E3CD, U+E42E, U+E5AA, U+E6FB) follow the image: looked at side by side, each glyph is the character Table 4 prints it under, and the draft row points elsewhere.
+- **BabelStone PUA** (U+E002 to U+E6FB, the four scan fonts, which West says share the code points of his private font). 780 code points. N5261R's Table 4 prints the fonts' glyphs as images, so each image is matched to its font's glyphs. 775 are matched at a similarity of 0.8 or more with one character each, and N5207's Table 6, which keeps many of the same glyphs as text, agrees on 771 of the 773 it can check.
+  - The other two (U+E42E, U+E6FB) follow the image: looked at side by side, each glyph is the character Table 4 prints it under, and the draft row points elsewhere.
   - U+E6F4 draws two characters: U+18F70 in Tianyige and U+1905C in Toyo Bunko.
-  - 12 are known only from the text.
-  - 4 have no link yet (U+E0DC, U+E686, U+E6F2, U+E6F3).
+  - 2 are known only from Table 6 text (U+E0DC → U+18E8C, U+E2E8 → U+18FEB).
+  - 2 have no Unicode 18 character: U+E63B is a scribal miswriting of U+E0BF (U+18E79) in *goro* ‘far’ (N5207 Table 6 Note 21) and is not encoded in N5261R Table 4; U+E6F3 appears only in Jurchen Toyo Bunko and is absent from N5207 Table 6 and N5261R Table 4.
 - **N5207 draft code points** are listed per character. They fall in the same block as the final code points and mean different characters, so nothing converts them and the site does not search them.
 - **Forms.** A legacy code names a glyph, and several can share one character. N5261R does not tie an X-reference to one of Alari's variant selectors, so that link is left open.
 - **Jurchen Small.** Its nine Private Use code points overlap the scan fonts' range and are a different script, encoded in Unicode's Khitan Small Script block. They are not tabulated here.

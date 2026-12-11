@@ -1,20 +1,20 @@
 encoding	legacy	unicode	fonts	evidence	score	note
 babelstone	E002	18E00	berlin tianyige	image+text	0.984	
-babelstone	E003	18E49	berlin tianyige	image+text	0.983	
+babelstone	E003	18E49	berlin tianyige	image+text	0.985	
 babelstone	E004	18E01	berlin toyo beijing tianyige	image+text	0.991	
 babelstone	E00B	18E03	berlin toyo tianyige	image+text	0.997	
 babelstone	E00E	18E16	berlin tianyige	image+text	0.995	
 babelstone	E00F	18E06	berlin toyo beijing tianyige	image+text	0.991	
 babelstone	E011	18E08	berlin tianyige	image+text	0.995	
-babelstone	E012	18E05	berlin toyo tianyige	image+text	0.994	
-babelstone	E013	18E09	berlin toyo tianyige	image+text	0.997	
+babelstone	E012	18E05	berlin toyo tianyige	image+text	0.997	
+babelstone	E013	18E09	berlin toyo tianyige	image+text	0.998	
 babelstone	E014	18E0A	berlin toyo beijing tianyige	image+text	0.994	
-babelstone	E015	18E0B	berlin tianyige	image+text	0.991	
-babelstone	E016	18E14	berlin toyo tianyige	image+text	0.985	
+babelstone	E015	18E0B	berlin tianyige	image+text	0.992	
+babelstone	E016	18E14	berlin toyo tianyige	image+text	0.987	
 babelstone	E01A	18E0E	berlin toyo	image+text	0.995	
 babelstone	E01E	18E0F	berlin toyo	image+text	0.994	
 babelstone	E022	18E12	berlin	image+text	0.993	
-babelstone	E02B	18E17	berlin tianyige	image+text	0.993	
+babelstone	E02B	18E17	berlin tianyige	image+text	0.995	
 babelstone	E02F	18E1A	berlin	image+text	0.990	
 babelstone	E030	18E1B	toyo	image+text	0.980	
 babelstone	E032	18E1D	berlin beijing tianyige	image+text	0.992	
@@ -27,37 +27,37 @@ babelstone	E04A	18E28	berlin tianyige	image+text	0.999
 babelstone	E04C	18E29	berlin toyo tianyige	image+text	0.978	
 babelstone	E04D	18E2A	berlin	image+text	0.993	
 babelstone	E04E	18E2B	berlin tianyige	image+text	0.992	
-babelstone	E04F	18E2C	berlin tianyige	text		
+babelstone	E04F	18E2C	berlin tianyige	image+text	0.998	
 babelstone	E050	18E2E	berlin	image+text	0.993	
 babelstone	E052	18E2F	berlin toyo tianyige	image+text	0.991	
 babelstone	E055	18E31	berlin tianyige	image+text	0.998	
-babelstone	E057	18E33	berlin toyo tianyige	image+text	0.987	
-babelstone	E059	18E32	berlin tianyige	image+text	0.986	
-babelstone	E05A	190D8	berlin toyo tianyige	text		
+babelstone	E057	18E33	berlin toyo tianyige	image+text	0.996	
+babelstone	E059	18E32	berlin tianyige	image+text	0.995	
+babelstone	E05A	190D8	berlin toyo tianyige	image+text	0.997	
 babelstone	E05B	190D8	beijing	image+text	0.914	
 babelstone	E060	18E34	berlin	image+text	0.980	
 babelstone	E061	18E35	berlin	image+text	0.995	
-babelstone	E062	18E36	berlin tianyige	image+text	0.986	
-babelstone	E064	18E38	berlin tianyige	image+text	0.985	
+babelstone	E062	18E36	berlin tianyige	image+text	0.996	
+babelstone	E064	18E38	berlin tianyige	image+text	0.995	
 babelstone	E066	18E3A	berlin tianyige	image+text	0.994	
 babelstone	E067	18E3B	berlin toyo tianyige	image+text	0.996	
 babelstone	E06A	18E3E	berlin toyo	image+text	0.989	
 babelstone	E06C	18E3F	berlin toyo beijing tianyige	image+text	0.999	
 babelstone	E06F	18E41	berlin toyo tianyige	image+text	0.992	
 babelstone	E071	18E1D	berlin toyo	image+text	0.990	
-babelstone	E072	18E42	berlin toyo tianyige	image+text	0.995	
+babelstone	E072	18E42	berlin toyo tianyige	image+text	0.998	
 babelstone	E074	18E44	berlin tianyige	image+text	0.992	
 babelstone	E078	18E48	berlin	image+text	0.997	
 babelstone	E079	18E4A	berlin toyo	image+text	0.998	
-babelstone	E07A	18E4B	berlin tianyige	image+text	0.944	
-babelstone	E07C	18E4D	berlin toyo tianyige	image+text	0.961	
-babelstone	E07D	18E4E	berlin toyo	image+text	0.996	
+babelstone	E07A	18E4B	berlin tianyige	image+text	0.982	
+babelstone	E07C	18E4D	berlin toyo tianyige	image+text	0.990	
+babelstone	E07D	18E4E	berlin toyo	image+text	0.997	
 babelstone	E07E	18E4F	berlin toyo tianyige	image+text	0.994	
 babelstone	E081	18E52	berlin toyo beijing tianyige	image+text	0.999	
 babelstone	E082	18E51	berlin toyo tianyige	image+text	0.996	
 babelstone	E085	18E55	berlin tianyige	image+text	0.988	
 babelstone	E086	18E56	berlin tianyige	image+text	0.994	
-babelstone	E087	18E57	berlin toyo beijing tianyige	image+text	0.967	
+babelstone	E087	18E57	berlin toyo beijing tianyige	image+text	0.994	
 babelstone	E088	18E58	berlin tianyige	image+text	0.991	
 babelstone	E08B	18E5C	berlin tianyige	image+text	0.997	
 babelstone	E08E	18E5E	berlin toyo beijing tianyige	image+text	0.997	
@@ -70,15 +70,15 @@ babelstone	E09B	18E65	berlin tianyige	image+text	0.996
 babelstone	E09D	18E66	berlin toyo tianyige	image+text	0.993	
 babelstone	E0A5	18E6C	berlin toyo tianyige	image+text	0.996	
 babelstone	E0A6	18E69	berlin tianyige	image+text	0.975	
-babelstone	E0A8	18E6D	berlin toyo beijing	image+text	0.931	
+babelstone	E0A8	18E6D	berlin toyo beijing	image+text	0.999	
 babelstone	E0B0	18E70	berlin	image+text	0.935	
 babelstone	E0B1	18E71	berlin toyo beijing tianyige	image+text	0.991	
 babelstone	E0B6	18E73	berlin toyo tianyige	image+text	0.998	
-babelstone	E0BA	18E76	berlin toyo beijing tianyige	image+text	0.993	
+babelstone	E0BA	18E76	berlin toyo beijing tianyige	image+text	0.996	
 babelstone	E0BB	18E77	berlin toyo tianyige	image+text	0.990	
 babelstone	E0BC	18E78	berlin toyo beijing tianyige	image+text	0.994	
 babelstone	E0BF	18E79	berlin toyo beijing tianyige	image+text	0.991	
-babelstone	E0C1	18E7A	berlin tianyige	image+text	0.997	
+babelstone	E0C1	18E7A	berlin tianyige	image+text	0.998	
 babelstone	E0C2	18E7B	berlin toyo tianyige	image+text	0.996	
 babelstone	E0C3	18E7C	berlin toyo tianyige	image+text	0.996	
 babelstone	E0C6	18E7F	toyo	image+text	0.923	
@@ -88,15 +88,15 @@ babelstone	E0CC	18E83	berlin	image+text	0.943
 babelstone	E0D2	18E88	berlin	image+text	0.969	
 babelstone	E0D6	18E8A	berlin tianyige	image+text	0.996	
 babelstone	E0DB	18E8C	berlin tianyige	image+text	0.998	
-babelstone	E0DC		berlin tianyige	unmapped		no glyph in Table 4 clears the match; Table 6 text allows 18E8C 18E99
+babelstone	E0DC	18E8C	berlin tianyige	text		
 babelstone	E0DE	18E8E	berlin	image+text	0.997	
-babelstone	E0DF	18E8F	berlin toyo tianyige	image+text	0.995	
+babelstone	E0DF	18E8F	berlin toyo tianyige	image+text	0.998	
 babelstone	E0E2	18E91	beijing	image+text	0.939	
 babelstone	E0E3	18E92	berlin toyo tianyige	image+text	0.997	
 babelstone	E0E6	18E93	berlin	image+text	0.998	
 babelstone	E0E7	18E94	berlin tianyige	image+text	0.996	
-babelstone	E0EB	18E95	berlin tianyige	image+text	0.892	
-babelstone	E0EC	18E96	berlin tianyige	image+text	0.888	
+babelstone	E0EB	18E95	berlin tianyige	image+text	0.980	
+babelstone	E0EC	18E96	berlin tianyige	image+text	0.978	
 babelstone	E0EE	18E97	berlin tianyige	image+text	0.989	
 babelstone	E0EF	18E98	berlin	image+text	0.997	
 babelstone	E0F1	18E99	berlin toyo tianyige	image+text	0.996	
@@ -108,21 +108,21 @@ babelstone	E0FC	18EA0	berlin tianyige	image+text	0.888
 babelstone	E0FE	18EA2	berlin toyo tianyige	image+text	0.995	
 babelstone	E0FF	18EA3	berlin toyo tianyige	image+text	0.994	
 babelstone	E101	18EA4	berlin tianyige	image+text	0.991	
-babelstone	E104	18EA5	berlin tianyige	image+text	0.908	
+babelstone	E104	18EA5	berlin tianyige	image+text	0.957	
 babelstone	E108	18EA7	berlin	image+text	0.949	
-babelstone	E109	18EA8	berlin toyo beijing tianyige	image+text	0.988	
-babelstone	E10A	18EA9	berlin toyo tianyige	image+text	0.993	
+babelstone	E109	18EA8	berlin toyo beijing tianyige	image+text	0.991	
+babelstone	E10A	18EA9	berlin toyo tianyige	image+text	0.998	
 babelstone	E10D	18E9C	berlin toyo tianyige	image+text	0.997	
 babelstone	E10F	18EAA	berlin toyo beijing	image+text	0.996	
 babelstone	E112	18EAC	berlin toyo beijing tianyige	image+text	0.995	
 babelstone	E113	18EAD	berlin	image+text	0.992	
-babelstone	E114	18EAE	berlin toyo beijing tianyige	image+text	0.987	
+babelstone	E114	18EAE	berlin toyo beijing tianyige	image+text	0.997	
 babelstone	E117	19161	berlin toyo tianyige	image+text	0.990	
 babelstone	E11E	18EB2	berlin toyo	image+text	0.993	
 babelstone	E122	18EB1	beijing	image+text	0.964	
-babelstone	E123	18EB1	berlin toyo tianyige	image+text	0.901	
+babelstone	E123	18EB1	berlin toyo tianyige	image+text	0.928	
 babelstone	E125	18EB4	berlin	image+text	0.992	
-babelstone	E126	18EB5	berlin toyo tianyige	image+text	0.982	
+babelstone	E126	18EB5	berlin toyo tianyige	image+text	0.985	
 babelstone	E12B	18EB7	berlin toyo tianyige	image+text	0.998	
 babelstone	E12D	18EB9	berlin toyo tianyige	image+text	0.998	
 babelstone	E134	18EBB	berlin	image+text	0.984	
@@ -131,92 +131,92 @@ babelstone	E137	18EBD	berlin	image+text	0.989
 babelstone	E13C	18EBF	berlin	image+text	0.918	
 babelstone	E13D	18EC0	toyo	image+text	0.998	
 babelstone	E13E	18EC1	berlin tianyige	image+text	0.956	
-babelstone	E13F	18EC2	berlin toyo beijing tianyige	image+text	0.984	
+babelstone	E13F	18EC2	berlin toyo beijing tianyige	image+text	0.997	
 babelstone	E145	18EC8	berlin toyo beijing tianyige	image+text	0.992	
 babelstone	E148	18ECA	berlin tianyige	image+text	0.993	
 babelstone	E149	18EC9	berlin tianyige	image+text	0.997	
 babelstone	E14C	18ECB	berlin toyo beijing	image+text	0.997	
 babelstone	E150	18ECD	beijing	image+text	0.983	
-babelstone	E151	18ECE	berlin toyo beijing tianyige	image+text	0.983	
+babelstone	E151	18ECE	berlin toyo beijing tianyige	image+text	0.992	
 babelstone	E153	18ECF	berlin toyo tianyige	image+text	0.995	
-babelstone	E155	18ED0	berlin toyo beijing tianyige	image+text	0.992	
+babelstone	E155	18ED0	berlin toyo beijing tianyige	image+text	0.997	
 babelstone	E156	18ED1	berlin toyo tianyige	image+text	0.998	
 babelstone	E159	18ED3	berlin	image+text	0.991	
 babelstone	E15B	18ED4	berlin tianyige	image+text	0.993	
 babelstone	E15C	18ED5	berlin	image+text	0.996	
 babelstone	E15F	18ED6	berlin	image+text	0.968	
-babelstone	E161	18ED7	berlin toyo tianyige	image+text	0.991	
+babelstone	E161	18ED7	berlin toyo tianyige	image+text	0.995	
 babelstone	E165	18EDA	berlin tianyige	image+text	0.998	
 babelstone	E166	18EDB	berlin toyo tianyige	image+text	0.998	
 babelstone	E167	18EDC	berlin	image+text	0.989	
 babelstone	E168	18EDD	berlin toyo tianyige	image+text	0.990	
 babelstone	E169	18EDF	berlin	image+text	0.996	
-babelstone	E16B	18EE0	berlin tianyige	image+text	0.990	
+babelstone	E16B	18EE0	berlin tianyige	image+text	0.998	
 babelstone	E16F	18EE2	berlin tianyige	image+text	0.998	
 babelstone	E171	18EE5	berlin	image+text	0.884	
 babelstone	E173	18EE6	berlin toyo tianyige	image+text	0.998	
 babelstone	E175	18EE8	berlin toyo beijing tianyige	image+text	0.989	
 babelstone	E178	18EE9	berlin toyo	image+text	0.993	
 babelstone	E17A	18EEA	berlin toyo	image+text	0.991	
-babelstone	E17D	18EEC	berlin toyo tianyige	image+text	0.993	
+babelstone	E17D	18EEC	berlin toyo tianyige	image+text	0.995	
 babelstone	E17E	18EED	berlin	image+text	0.983	
 babelstone	E180	18EF0	berlin toyo beijing tianyige	image+text	0.993	
 babelstone	E181	18EF1	berlin toyo tianyige	image+text	0.993	
 babelstone	E184	18EF6	berlin toyo	image+text	0.989	
 babelstone	E186	19051	berlin toyo beijing tianyige	image+text	0.998	
-babelstone	E187	18EF2	berlin toyo tianyige	image+text	0.977	
+babelstone	E187	18EF2	berlin toyo tianyige	image+text	0.986	
 babelstone	E189	18EF4	berlin tianyige	image+text	0.996	
 babelstone	E18E	18EF8	berlin toyo tianyige	image+text	0.997	
 babelstone	E191	18EF7	berlin tianyige	image+text	0.994	
 babelstone	E193	18EF8	beijing	image+text	0.958	
 babelstone	E194	18EF9	berlin toyo tianyige	image+text	0.987	
-babelstone	E195	18EFC	berlin tianyige	image+text	0.959	
+babelstone	E195	18EFC	berlin tianyige	image+text	0.980	
 babelstone	E19B	18EFF	berlin toyo tianyige	image+text	0.997	
 babelstone	E19C	18F02	berlin tianyige	image+text	0.995	
 babelstone	E19D	18F00	berlin tianyige	image+text	0.996	
-babelstone	E19E	18F01	berlin tianyige	image+text	0.962	
+babelstone	E19E	18F01	berlin tianyige	image+text	0.995	
 babelstone	E1A0	18F03	berlin toyo beijing	image+text	0.992	
 babelstone	E1A3	18F04	berlin toyo tianyige	image+text	0.995	
-babelstone	E1A5	18E39	berlin tianyige	image+text	0.977	
+babelstone	E1A5	18E39	berlin tianyige	image+text	0.989	
 babelstone	E1A6	18F06	berlin	image+text	0.994	
 babelstone	E1A7	18F05	berlin toyo	image+text	0.993	
 babelstone	E1AE	18F07	berlin tianyige	image+text	0.994	
 babelstone	E1B0	18F08	berlin toyo tianyige	image+text	0.995	
-babelstone	E1B6	18F0D	berlin tianyige	image+text	0.922	
+babelstone	E1B6	18F0D	berlin tianyige	image+text	0.989	
 babelstone	E1CC	18F11	berlin toyo beijing tianyige	image+text	0.992	
-babelstone	E1CE	18F12	berlin tianyige	image+text	0.877	
+babelstone	E1CE	18F12	berlin tianyige	image+text	0.952	
 babelstone	E1D1	18F14	berlin toyo tianyige	image+text	0.997	
 babelstone	E1D2	18F15	berlin tianyige	image+text	0.997	
 babelstone	E1D4	18F16	berlin tianyige	image+text	0.993	
 babelstone	E1D5	18F17	berlin tianyige	image+text	0.988	
 babelstone	E1D8	18F18	berlin tianyige	image+text	0.993	
-babelstone	E1DC	18F1C	berlin tianyige	image+text	0.994	
+babelstone	E1DC	18F1C	berlin tianyige	image+text	0.997	
 babelstone	E1DD	18F1D	berlin toyo tianyige	image+text	0.992	
 babelstone	E1DF	18F2A	berlin toyo beijing	image+text	0.990	
 babelstone	E1E0	18F2B	berlin tianyige	image+text	0.998	
-babelstone	E1E2	18F2D	berlin toyo beijing tianyige	image+text	0.980	
+babelstone	E1E2	18F2D	berlin toyo beijing tianyige	image+text	0.998	
 babelstone	E1E3	18F2E	beijing	image+text	0.985	
 babelstone	E1E4	18F2F	beijing	image+text	0.937	
 babelstone	E1E6	18F1E	berlin tianyige	image+text	0.985	
-babelstone	E1E7	18F1F	berlin toyo tianyige	image+text	0.992	
+babelstone	E1E7	18F1F	berlin toyo tianyige	image+text	0.996	
 babelstone	E1ED	18F23	beijing	image+text	0.962	
 babelstone	E1EE	18F30	berlin toyo beijing tianyige	image+text	0.997	
 babelstone	E1F0	18F31	berlin tianyige	image+text	0.995	
 babelstone	E1F2	18F32	berlin toyo tianyige	image+text	0.999	
-babelstone	E1F5	18F33	berlin toyo beijing tianyige	image+text	0.931	
+babelstone	E1F5	18F33	berlin toyo beijing tianyige	image+text	0.995	
 babelstone	E1F6	18F28	berlin toyo	image+text	0.993	
 babelstone	E1F8	18F24	berlin tianyige	image+text	0.905	
 babelstone	E1FD	18F34	berlin tianyige	image+text	0.990	
-babelstone	E200	18F37	berlin tianyige	image+text	0.992	
+babelstone	E200	18F37	berlin tianyige	image+text	0.993	
 babelstone	E202	18F28	beijing	image+text	0.981	
 babelstone	E203	18F29	berlin toyo tianyige	image+text	0.997	
 babelstone	E208	18F3C	berlin	image+text	0.986	
 babelstone	E20E	18F3D	berlin tianyige	image+text	0.997	
-babelstone	E20F	18F3E	berlin toyo tianyige	image+text	0.989	
+babelstone	E20F	18F3E	berlin toyo tianyige	image+text	0.994	
 babelstone	E210	18F3F	berlin toyo	image+text	0.990	
 babelstone	E211	18F40	berlin tianyige	image+text	0.989	
 babelstone	E216	18F44	berlin tianyige	image+text	0.994	
-babelstone	E217	18F45	berlin toyo tianyige	image+text	0.995	
+babelstone	E217	18F45	berlin toyo tianyige	image+text	0.997	
 babelstone	E21B	18F48	berlin toyo tianyige	image+text	0.991	
 babelstone	E21D	18F4A	berlin toyo	image+text	0.996	
 babelstone	E21E	18F4B	berlin toyo tianyige	image+text	0.993	
@@ -224,7 +224,7 @@ babelstone	E21F	18F4C	toyo	image+text	0.874
 babelstone	E220	18F4D	berlin toyo tianyige	image+text	0.977	
 babelstone	E222	18F43	berlin tianyige	image+text	0.997	
 babelstone	E223	18F4E	berlin tianyige	image+text	0.998	
-babelstone	E224	18F4F	berlin toyo tianyige	image+text	0.994	
+babelstone	E224	18F4F	berlin toyo tianyige	image+text	0.999	
 babelstone	E225	18F4F	berlin beijing	image+text	0.932	
 babelstone	E226	18F50	berlin toyo tianyige	image+text	0.991	
 babelstone	E227	18F51	berlin toyo beijing tianyige	image+text	0.992	
@@ -238,23 +238,23 @@ babelstone	E235	18F5A	berlin toyo tianyige	image+text	0.996
 babelstone	E237	18F5B	berlin tianyige	image+text	0.995	
 babelstone	E239	18F5D	berlin toyo tianyige	image+text	0.993	
 babelstone	E23A	18F5E	berlin toyo	image+text	0.996	
-babelstone	E23C	18F5F	berlin tianyige	image+text	0.988	
+babelstone	E23C	18F5F	berlin tianyige	image+text	0.989	
 babelstone	E23E	18F62	berlin tianyige	image+text	0.985	
 babelstone	E23F	18F63	beijing	image+text	0.944	
 babelstone	E240	18F64	berlin tianyige	image+text	0.976	
 babelstone	E241	18F65	berlin	image+text	0.992	
-babelstone	E242	18F66	berlin tianyige	text		
+babelstone	E242	18F66	berlin tianyige	image+text	0.996	
 babelstone	E247	18F22	berlin toyo tianyige	image+text	0.999	
 babelstone	E248	18F6A	berlin toyo tianyige	image+text	0.997	
 babelstone	E24A	18F6B	berlin toyo tianyige	image+text	0.992	
 babelstone	E24C	18F6C	berlin toyo tianyige	image+text	0.997	
-babelstone	E24D	18F6D	berlin toyo tianyige	image+text	0.993	
+babelstone	E24D	18F6D	berlin toyo tianyige	image+text	0.998	
 babelstone	E24E	18F74	berlin	image+text	0.990	
 babelstone	E24F	18F6F	berlin	image+text	0.912	
 babelstone	E250	18F70	berlin	image+text	0.991	
 babelstone	E256	18F73	berlin toyo tianyige	image+text	0.994	
 babelstone	E257	18F75	berlin	image+text	0.954	
-babelstone	E258	18F76	berlin toyo beijing	image+text	0.944	
+babelstone	E258	18F76	berlin toyo beijing	image+text	0.987	
 babelstone	E259	18F77	berlin	image+text	0.994	
 babelstone	E25A	18F78	berlin toyo tianyige	image+text	0.994	
 babelstone	E25C	18F79	berlin toyo	image+text	0.997	
@@ -264,7 +264,7 @@ babelstone	E262	18F7D	berlin toyo tianyige	image+text	0.998
 babelstone	E263	18F7E	berlin tianyige	image+text	0.995	
 babelstone	E265	18F80	toyo	image+text	0.994	
 babelstone	E266	18F81	berlin	image+text	0.992	
-babelstone	E269	18F83	berlin toyo beijing tianyige	image+text	0.994	
+babelstone	E269	18F83	berlin toyo beijing tianyige	image+text	0.997	
 babelstone	E26A	18F84	berlin toyo beijing tianyige	image+text	0.999	
 babelstone	E26B	18F85	berlin	image+text	0.985	
 babelstone	E26C	18F86	berlin	image+text	0.985	
@@ -275,18 +275,18 @@ babelstone	E275	18F8D	berlin toyo tianyige	image+text	0.989
 babelstone	E27A	18F8F	beijing	image+text	0.975	
 babelstone	E27B	18F8F	berlin toyo	image+text	0.994	
 babelstone	E27C	18F90	berlin toyo tianyige	image+text	0.995	
-babelstone	E27E	18F91	berlin toyo beijing tianyige	image+text	0.992	
+babelstone	E27E	18F91	berlin toyo beijing tianyige	image+text	0.994	
 babelstone	E27F	18F92	berlin	image+text	0.997	
 babelstone	E281	18F38	berlin	image+text	0.996	
-babelstone	E282	18F95	berlin	image	0.894	draft row in N5207 Table 6 leads to 18F9C
+babelstone	E282	18F95	berlin	image	0.894	
 babelstone	E284	18F93	berlin tianyige	image+text	0.998	
 babelstone	E285	18F94	berlin toyo tianyige	image+text	0.997	
-babelstone	E28A	18F97	berlin tianyige	image+text	0.931	
+babelstone	E28A	18F97	berlin tianyige	image+text	0.972	
 babelstone	E28B	18F98	berlin	image+text	0.899	
 babelstone	E28D	18F99	berlin tianyige	image+text	0.990	
 babelstone	E28F	18F9D	berlin toyo tianyige	image+text	0.992	
 babelstone	E291	18F9F	berlin tianyige	image+text	0.991	
-babelstone	E292	18FA0	berlin toyo tianyige	image+text	0.987	
+babelstone	E292	18FA0	berlin toyo tianyige	image+text	0.996	
 babelstone	E293	18FA1	berlin	image+text	0.924	
 babelstone	E296	18FA2	berlin	image+text	0.848	
 babelstone	E297	18FA8	beijing	image+text	0.995	
@@ -317,20 +317,20 @@ babelstone	E2C3	18FC2	berlin toyo beijing	image+text	0.998
 babelstone	E2C4	18FC5	beijing	image+text	0.984	
 babelstone	E2C5	18FDC	berlin tianyige	image+text	0.994	
 babelstone	E2C6	18EBA	berlin tianyige	image+text	0.987	
-babelstone	E2C7	18FC6	berlin tianyige	image+text	0.913	
+babelstone	E2C7	18FC6	berlin tianyige	image+text	0.977	
 babelstone	E2C8	18FC7	beijing	image+text	0.995	
-babelstone	E2CD	18FCA	berlin toyo beijing tianyige	image+text	0.996	
+babelstone	E2CD	18FCA	berlin toyo beijing tianyige	image+text	0.998	
 babelstone	E2CF	18FCC	berlin toyo tianyige	image+text	0.991	
 babelstone	E2D3	18FCD	berlin tianyige	image+text	0.998	
 babelstone	E2D5	18FCE	toyo	image+text	0.996	
-babelstone	E2D6	18FCF	berlin tianyige	image+text	0.896	
-babelstone	E2D8	18FD0	berlin toyo tianyige	image+text	0.987	
+babelstone	E2D6	18FCF	berlin tianyige	image+text	0.977	
+babelstone	E2D8	18FD0	berlin toyo tianyige	image+text	0.996	
 babelstone	E2DB	18FE5	berlin toyo tianyige	image+text	0.988	
 babelstone	E2DC	18FD2	berlin toyo beijing tianyige	image+text	0.995	
 babelstone	E2E1	18FD5	berlin toyo tianyige	image+text	0.997	
 babelstone	E2E2	18FD6	berlin toyo tianyige	image+text	0.996	
 babelstone	E2E4	18E0D	berlin toyo beijing	image+text	0.996	
-babelstone	E2E6	18FD7	berlin toyo tianyige	image+text	0.992	
+babelstone	E2E6	18FD7	berlin toyo tianyige	image+text	0.996	
 babelstone	E2E8	18FEB	berlin	text		
 babelstone	E2EB	18FE1	tianyige	image+text	0.919	
 babelstone	E2EE	18FDB	berlin toyo tianyige	image+text	0.988	
@@ -340,17 +340,17 @@ babelstone	E2F5	18FE0	berlin	image+text	0.904
 babelstone	E2F7	18FE1	berlin toyo beijing tianyige	image+text	0.998	
 babelstone	E2F9	18FE2	berlin tianyige	image+text	0.996	
 babelstone	E2FE	18FE4	toyo	image+text	0.998	
-babelstone	E302	18FE5	berlin tianyige	image+text	0.985	
+babelstone	E302	18FE5	berlin tianyige	image+text	0.990	
 babelstone	E305	18FE6	berlin	image+text	0.997	
 babelstone	E308	18FE9	beijing	image+text	0.991	
 babelstone	E309	18FEA	berlin toyo tianyige	image+text	0.990	
 babelstone	E30A	18FEB	beijing	image+text	0.979	
-babelstone	E30B	18FEB	berlin toyo tianyige	text		
+babelstone	E30B	18FEB	berlin toyo tianyige	image+text	0.998	
 babelstone	E30D	18FEC	berlin toyo tianyige	image+text	0.990	
-babelstone	E315	18FF1	berlin toyo beijing tianyige	image+text	0.992	
+babelstone	E315	18FF1	berlin toyo beijing tianyige	image+text	0.994	
 babelstone	E316	18FF2	berlin tianyige	image+text	0.992	
 babelstone	E31A	18FF3	berlin toyo tianyige	image+text	0.992	
-babelstone	E31C	18FF5	berlin toyo tianyige	image+text	0.987	
+babelstone	E31C	18FF5	berlin toyo tianyige	image+text	0.993	
 babelstone	E31F	18FF7	berlin toyo	image+text	0.993	
 babelstone	E320	18FD9	berlin	image+text	0.928	
 babelstone	E321	18FF8	berlin	image+text	0.994	
@@ -370,46 +370,46 @@ babelstone	E33A	19002	beijing	image+text	0.923
 babelstone	E33C	19003	toyo	image+text	0.988	
 babelstone	E33D	19004	berlin	image+text	0.993	
 babelstone	E33F	19005	berlin toyo tianyige	image+text	0.996	
-babelstone	E340	19006	berlin toyo tianyige	image+text	0.957	
+babelstone	E340	19006	berlin toyo tianyige	image+text	0.982	
 babelstone	E346	1900B	toyo	image+text	0.940	
 babelstone	E34B	1900A	beijing	image+text	0.989	
-babelstone	E34C	1900D	berlin toyo tianyige	image+text	0.933	
+babelstone	E34C	1900D	berlin toyo tianyige	image+text	0.997	
 babelstone	E34D	1900E	berlin toyo tianyige	image+text	0.997	
-babelstone	E354	19011	berlin tianyige	image+text	0.992	
+babelstone	E354	19011	berlin tianyige	image+text	0.994	
 babelstone	E355	19012	berlin toyo	image+text	0.991	
 babelstone	E358	19110	berlin	image+text	0.990	
-babelstone	E359	19014	berlin toyo tianyige	image+text	0.992	
-babelstone	E361	19017	berlin tianyige	image+text	0.976	
+babelstone	E359	19014	berlin toyo tianyige	image+text	0.999	
+babelstone	E361	19017	berlin tianyige	image+text	0.991	
 babelstone	E367	1901A	berlin tianyige	image+text	0.992	
-babelstone	E368	1901C	berlin toyo beijing	image+text	0.960	
+babelstone	E368	1901C	berlin toyo beijing	image+text	0.996	
 babelstone	E36B	1901D	berlin toyo tianyige	image+text	0.998	
 babelstone	E36F	1901F	berlin toyo tianyige	image+text	0.997	
-babelstone	E370	19020	berlin tianyige	image+text	0.982	
-babelstone	E373	19021	berlin toyo tianyige	image+text	0.987	
+babelstone	E370	19020	berlin tianyige	image+text	0.988	
+babelstone	E373	19021	berlin toyo tianyige	image+text	0.989	
 babelstone	E375	19023	berlin toyo tianyige	image+text	0.998	
 babelstone	E378	19025	berlin toyo tianyige	image+text	0.996	
 babelstone	E379	19026	berlin toyo tianyige	image+text	0.998	
 babelstone	E37B	19027	berlin toyo tianyige	image+text	0.997	
 babelstone	E37D	18E85	berlin	image+text	0.998	
-babelstone	E37E	19029	berlin tianyige	image+text	0.989	
+babelstone	E37E	19029	berlin tianyige	image+text	0.991	
 babelstone	E37F	1902A	berlin toyo tianyige	image+text	0.998	
 babelstone	E380	18E86	berlin	image+text	0.995	
 babelstone	E381	1902B	berlin tianyige	image+text	0.983	
 babelstone	E387	1902E	berlin tianyige	image+text	0.996	
-babelstone	E38C	19031	berlin toyo tianyige	image+text	0.881	
-babelstone	E38F	18E89	berlin toyo tianyige	image+text	0.989	
+babelstone	E38C	19031	berlin toyo tianyige	image+text	0.995	
+babelstone	E38F	18E89	berlin toyo tianyige	image+text	0.997	
 babelstone	E392	19035	berlin toyo tianyige	image+text	0.996	
 babelstone	E393	19036	berlin tianyige	image+text	0.998	
 babelstone	E39A	19037	berlin toyo beijing tianyige	image+text	0.996	
-babelstone	E39B	19038	berlin tianyige	image+text	0.994	
+babelstone	E39B	19038	berlin tianyige	image+text	0.996	
 babelstone	E39C	19039	berlin toyo beijing	image+text	0.994	
 babelstone	E39E	190AD	toyo	image+text	0.998	
-babelstone	E39F	1903B	berlin toyo tianyige	image+text	0.988	
+babelstone	E39F	1903B	berlin toyo tianyige	image+text	0.999	
 babelstone	E3A5	1904E	berlin toyo tianyige	image+text	0.993	
 babelstone	E3A7	19040	berlin toyo tianyige	image+text	0.998	
-babelstone	E3A8	19041	berlin toyo beijing tianyige	image+text	0.994	
+babelstone	E3A8	19041	berlin toyo beijing tianyige	image+text	0.995	
 babelstone	E3A9	19042	berlin tianyige	image+text	0.994	
-babelstone	E3AA	18EE4	berlin toyo tianyige	image+text	0.991	
+babelstone	E3AA	18EE4	berlin toyo tianyige	image+text	0.997	
 babelstone	E3AB	19058	berlin tianyige	image+text	0.998	
 babelstone	E3B0	1905C	berlin toyo tianyige	image+text	0.982	
 babelstone	E3B1	19044	berlin tianyige	image+text	0.985	
@@ -417,7 +417,7 @@ babelstone	E3B2	1905D	berlin toyo tianyige	image+text	0.991
 babelstone	E3B3	19045	berlin toyo tianyige	image+text	0.995	
 babelstone	E3B4	19046	berlin tianyige	image+text	0.987	
 babelstone	E3B6	19047	berlin toyo tianyige	image+text	0.997	
-babelstone	E3BB	19048	berlin toyo tianyige	image+text	0.994	
+babelstone	E3BB	19048	berlin toyo tianyige	image+text	0.995	
 babelstone	E3BC	19061	berlin tianyige	image+text	0.989	
 babelstone	E3BD	19062	berlin tianyige	image+text	0.995	
 babelstone	E3C2	19066	beijing	image+text	0.987	
@@ -427,54 +427,54 @@ babelstone	E3C7	19049	berlin toyo beijing tianyige	image+text	0.988
 babelstone	E3C8	1904A	berlin toyo tianyige	image+text	0.998	
 babelstone	E3C9	1904B	berlin tianyige	image+text	0.993	
 babelstone	E3CB	1904C	berlin tianyige	image+text	0.997	
-babelstone	E3CD	18FBC	berlin tianyige	image	0.996	draft row in N5207 Table 6 leads to 1905B
-babelstone	E3D3	19043	berlin tianyige	image+text	0.859	
+babelstone	E3CD	18FBC	berlin tianyige	image	0.996	
+babelstone	E3D3	19043	berlin tianyige	image+text	0.945	
 babelstone	E3D4	19053	berlin tianyige	image+text	0.996	
 babelstone	E3D5	19054	berlin toyo tianyige	image+text	0.997	
 babelstone	E3D6	19055	berlin toyo beijing tianyige	image+text	0.997	
 babelstone	E3D7	19056	berlin	image+text	0.995	
-babelstone	E3DB	1905B	berlin tianyige	image+text	0.902	
+babelstone	E3DB	1905B	berlin tianyige	image+text	0.993	
 babelstone	E3E2	1905E	berlin tianyige	image+text	0.997	
 babelstone	E3E6	19063	berlin	image+text	0.992	
 babelstone	E3E8	19064	berlin toyo tianyige	image+text	0.991	
-babelstone	E3ED	19069	berlin tianyige	image+text	0.987	
+babelstone	E3ED	19069	berlin tianyige	image+text	0.997	
 babelstone	E3EE	1906A	berlin toyo	image+text	0.994	
-babelstone	E3F1	1906D	berlin toyo beijing tianyige	image+text	0.991	
+babelstone	E3F1	1906D	berlin toyo beijing tianyige	image+text	0.997	
 babelstone	E3F2	1906E	berlin toyo tianyige	image+text	0.998	
 babelstone	E3F3	1906F	berlin toyo tianyige	image+text	0.997	
-babelstone	E3F4	19070	berlin toyo tianyige	image+text	0.997	
+babelstone	E3F4	19070	berlin toyo tianyige	image+text	0.999	
 babelstone	E3F6	19074	toyo	image+text	0.995	
-babelstone	E3F9	19072	berlin tianyige	image+text	0.928	
+babelstone	E3F9	19072	berlin tianyige	image+text	0.989	
 babelstone	E3FC	19075	berlin toyo tianyige	image+text	0.995	
-babelstone	E3FD	19076	berlin toyo tianyige	image+text	0.922	
-babelstone	E3FE	19077	berlin toyo beijing tianyige	image+text	0.990	
+babelstone	E3FD	19076	berlin toyo tianyige	image+text	0.995	
+babelstone	E3FE	19077	berlin toyo beijing tianyige	image+text	0.998	
 babelstone	E3FF	19078	berlin tianyige	image+text	0.992	
 babelstone	E401	19079	berlin toyo tianyige	image+text	0.998	
 babelstone	E403	1907A	berlin	image+text	0.985	
-babelstone	E404	1907B	berlin toyo	text		
+babelstone	E404	1907B	berlin toyo	image+text	0.990	
 babelstone	E405	19093	tianyige	image+text	0.919	
-babelstone	E408	1907C	berlin toyo tianyige	image+text	0.995	
+babelstone	E408	1907C	berlin toyo tianyige	image+text	0.998	
 babelstone	E409	1907D	berlin tianyige	image+text	0.989	
 babelstone	E40B	1907E	berlin toyo tianyige	image+text	0.999	
-babelstone	E40D	1907F	berlin tianyige	image+text	0.990	
+babelstone	E40D	1907F	berlin tianyige	image+text	0.997	
 babelstone	E40E	19080	berlin toyo tianyige	image+text	0.997	
 babelstone	E41B	19086	berlin toyo	image+text	0.983	
 babelstone	E41C	19086	beijing	image+text	0.964	
-babelstone	E41E	19087	berlin toyo tianyige	image+text	0.971	
+babelstone	E41E	19087	berlin toyo tianyige	image+text	0.999	
 babelstone	E420	19089	berlin toyo	image+text	0.997	
-babelstone	E421	1908A	berlin tianyige	image+text	0.981	
-babelstone	E422	1908B	berlin tianyige	image+text	0.906	
+babelstone	E421	1908A	berlin tianyige	image+text	0.993	
+babelstone	E422	1908B	berlin tianyige	image+text	0.989	
 babelstone	E426	1908C	berlin toyo	image+text	0.998	
 babelstone	E427	1908D	berlin toyo	image+text	0.990	
 babelstone	E42A	19090	toyo	image+text	0.952	
 babelstone	E42B	1908F	berlin tianyige	image+text	0.996	
-babelstone	E42E	19092	berlin toyo tianyige	image	0.994	draft row in N5207 Table 6 leads to 1906E 19098
-babelstone	E436	19093	berlin toyo	image+text	0.990	
+babelstone	E42E	19092	berlin toyo tianyige	image	0.994	draft row in N5207 Table 6 leads to 1906E
+babelstone	E436	19093	berlin toyo	image+text	0.996	
 babelstone	E437	19093	berlin tianyige	image+text	0.987	
 babelstone	E43A	19094	toyo	image+text	0.997	
 babelstone	E442	19098	berlin tianyige	image+text	0.995	
 babelstone	E443	1907B	beijing	image+text	0.996	
-babelstone	E445	1909A	berlin tianyige	image+text	0.982	
+babelstone	E445	1909A	berlin tianyige	image+text	0.992	
 babelstone	E44C	19131	berlin tianyige	image+text	0.991	
 babelstone	E44D	1909E	beijing	image+text	0.991	
 babelstone	E44E	1909F	beijing	image+text	0.994	
@@ -486,42 +486,42 @@ babelstone	E459	190A8	berlin toyo beijing tianyige	image+text	0.999
 babelstone	E45A	190A9	berlin toyo tianyige	image+text	0.997	
 babelstone	E45B	190AA	toyo	image+text	0.991	
 babelstone	E45C	190AB	berlin tianyige	image+text	0.978	
-babelstone	E460	190AC	berlin toyo tianyige	image+text	0.992	
-babelstone	E466	190AE	berlin toyo tianyige	image+text	0.986	
+babelstone	E460	190AC	berlin toyo tianyige	image+text	0.994	
+babelstone	E466	190AE	berlin toyo tianyige	image+text	0.992	
 babelstone	E469	18FC4	berlin tianyige	image+text	0.997	
 babelstone	E46C	18E5B	berlin toyo tianyige	image+text	0.964	
 babelstone	E46D	18EE4	beijing	image+text	0.909	
-babelstone	E472	190B4	berlin toyo tianyige	image+text	0.992	
-babelstone	E477	190B2	berlin toyo	image+text	0.995	
+babelstone	E472	190B4	berlin toyo tianyige	image+text	0.997	
+babelstone	E477	190B2	berlin toyo	image+text	0.998	
 babelstone	E479	1910E	berlin	image+text	0.986	
-babelstone	E47B	190BB	berlin toyo beijing	image+text	0.956	
+babelstone	E47B	190BB	berlin toyo beijing	image+text	0.994	
 babelstone	E47E	190B9	berlin tianyige	image+text	0.996	
 babelstone	E47F	190BD	berlin tianyige	image+text	0.998	
-babelstone	E480	190BE	berlin toyo beijing tianyige	image+text	0.996	
+babelstone	E480	190BE	berlin toyo beijing tianyige	image+text	0.997	
 babelstone	E482	190BF	berlin tianyige	image+text	0.991	
 babelstone	E483	190B8	berlin toyo tianyige	image+text	0.997	
 babelstone	E484	190C0	berlin tianyige	image+text	0.998	
 babelstone	E487	190C3	berlin toyo tianyige	image+text	0.997	
 babelstone	E488	190C4	toyo	image+text	0.886	
-babelstone	E48C	190C6	berlin toyo tianyige	image+text	0.993	
+babelstone	E48C	190C6	berlin toyo tianyige	image+text	0.997	
 babelstone	E48D	190C6	berlin	image+text	0.999	
-babelstone	E48F	190C8	berlin toyo tianyige	image+text	0.895	
+babelstone	E48F	190C8	berlin toyo tianyige	image+text	0.999	
 babelstone	E491	18EC7	beijing tianyige	image+text	0.999	
 babelstone	E492	190CA	berlin toyo tianyige	image+text	0.994	
-babelstone	E495	190CC	berlin tianyige	text		
-babelstone	E496	190CD	berlin toyo tianyige	image+text	0.995	
+babelstone	E495	190CC	berlin tianyige	image+text	0.998	
+babelstone	E496	190CD	berlin toyo tianyige	image+text	0.996	
 babelstone	E497	190CE	berlin	image+text	0.997	
-babelstone	E499	190D0	berlin toyo beijing tianyige	image+text	0.987	
-babelstone	E49A	190D1	berlin toyo tianyige	image+text	0.836	
-babelstone	E49B	190D2	berlin toyo beijing tianyige	image+text	0.979	
+babelstone	E499	190D0	berlin toyo beijing tianyige	image+text	0.992	
+babelstone	E49A	190D1	berlin toyo tianyige	image+text	0.980	
+babelstone	E49B	190D2	berlin toyo beijing tianyige	image+text	0.993	
 babelstone	E49C	190D3	berlin tianyige	image+text	0.994	
 babelstone	E49D	18E6F	berlin tianyige	image+text	0.995	
 babelstone	E49E	18EC7	berlin toyo tianyige	image+text	0.997	
 babelstone	E4A0	190D4	berlin toyo tianyige	image+text	0.998	
 babelstone	E4A1	190D5	berlin tianyige	image+text	0.996	
-babelstone	E4A3	190D7	berlin tianyige	image+text	0.989	
+babelstone	E4A3	190D7	berlin tianyige	image+text	0.992	
 babelstone	E4A9	190DA	berlin toyo tianyige	image+text	0.999	
-babelstone	E4AD	190DB	berlin toyo tianyige	image+text	0.967	
+babelstone	E4AD	190DB	berlin toyo tianyige	image+text	0.995	
 babelstone	E4AE	190DC	berlin tianyige	image+text	0.996	
 babelstone	E4B0	190DD	berlin	image+text	0.903	
 babelstone	E4B1	190DE	berlin	image+text	0.928	
@@ -534,11 +534,11 @@ babelstone	E4BA	190E6	berlin toyo tianyige	image+text	0.999
 babelstone	E4BC	190E8	berlin toyo tianyige	image+text	0.997	
 babelstone	E4BD	190E9	berlin	image+text	0.890	
 babelstone	E4BE	190EA	berlin toyo tianyige	image+text	0.996	
-babelstone	E4C1	190EC	berlin tianyige	image+text	0.978	
-babelstone	E4C3	190EE	berlin toyo tianyige	image+text	0.995	
+babelstone	E4C1	190EC	berlin tianyige	image+text	0.990	
+babelstone	E4C3	190EE	berlin toyo tianyige	image+text	0.997	
 babelstone	E4C4	190EF	berlin toyo	image+text	0.995	
-babelstone	E4C9	190F2	berlin toyo beijing tianyige	image+text	0.866	
-babelstone	E4CA	190F3	berlin tianyige	image+text	0.931	
+babelstone	E4C9	190F2	berlin toyo beijing tianyige	image+text	0.992	
+babelstone	E4CA	190F3	berlin tianyige	image+text	0.990	
 babelstone	E4CB	190F4	berlin tianyige	image+text	0.995	
 babelstone	E4CC	190F5	berlin toyo	image+text	0.903	
 babelstone	E4CD	190F6	berlin toyo tianyige	image+text	0.993	
@@ -546,42 +546,42 @@ babelstone	E4CE	190F7	berlin tianyige	image+text	0.995
 babelstone	E4D0	190F9	berlin	image+text	0.993	
 babelstone	E4D4	190FA	berlin toyo	image+text	0.993	
 babelstone	E4D5	190FD	berlin tianyige	image+text	0.993	
-babelstone	E4D8	190FE	berlin toyo beijing tianyige	image+text	0.951	
+babelstone	E4D8	190FE	berlin toyo beijing tianyige	image+text	0.995	
 babelstone	E4D9	190FF	berlin tianyige	image+text	0.996	
 babelstone	E4DA	19100	berlin tianyige	image+text	0.998	
 babelstone	E4DB	19101	berlin	image+text	0.987	
-babelstone	E4DD	19105	berlin toyo	text		
+babelstone	E4DD	19105	berlin toyo	image+text	0.997	
 babelstone	E4DE	19103	berlin tianyige	image+text	0.992	
 babelstone	E4DF	19102	berlin toyo tianyige	image+text	0.996	
-babelstone	E4E1	19106	berlin toyo beijing tianyige	image+text	0.926	
+babelstone	E4E1	19106	berlin toyo beijing tianyige	image+text	0.996	
 babelstone	E4E5	19107	berlin toyo tianyige	image+text	0.997	
 babelstone	E4E6	19108	berlin	image+text	0.882	
 babelstone	E4E7	19109	berlin	image+text	0.834	
 babelstone	E4E8	1910B	berlin tianyige	image+text	0.988	
 babelstone	E4EA	1910D	berlin tianyige	image+text	0.950	
 babelstone	E4EB	19105	beijing	image+text	0.953	
-babelstone	E4F0	19117	berlin toyo tianyige	image+text	0.990	
-babelstone	E4F5	19119	berlin toyo tianyige	text		
+babelstone	E4F0	19117	berlin toyo tianyige	image+text	0.996	
+babelstone	E4F5	19119	berlin toyo tianyige	image+text	0.991	
 babelstone	E4F6	19113	berlin tianyige	image+text	0.992	
-babelstone	E4F8	19114	berlin tianyige	image+text	0.831	
+babelstone	E4F8	19114	berlin tianyige	image+text	0.980	
 babelstone	E4FB	19116	berlin tianyige	image+text	0.994	
 babelstone	E505	19119	beijing	image+text	0.980	
-babelstone	E507	1911C	berlin tianyige	image+text	0.879	
-babelstone	E50D	1911E	berlin tianyige	image+text	0.802	
+babelstone	E507	1911C	berlin tianyige	image+text	0.998	
+babelstone	E50D	1911E	berlin tianyige	image+text	0.994	
 babelstone	E515	19124	berlin toyo beijing tianyige	image+text	0.997	
-babelstone	E516	19125	berlin toyo tianyige	image+text	0.925	
-babelstone	E517	19128	berlin toyo tianyige	image+text	0.993	
-babelstone	E518	19126	berlin toyo tianyige	image+text	0.978	
+babelstone	E516	19125	berlin toyo tianyige	image+text	0.984	
+babelstone	E517	19128	berlin toyo tianyige	image+text	0.997	
+babelstone	E518	19126	berlin toyo tianyige	image+text	0.995	
 babelstone	E521	19129	berlin toyo tianyige	image+text	0.997	
 babelstone	E523	1912A	berlin tianyige	image+text	0.992	
 babelstone	E524	1912B	berlin toyo tianyige	image+text	0.978	
 babelstone	E52B	1912D	berlin	image+text	0.993	
 babelstone	E52C	1912E	berlin toyo tianyige	image+text	0.990	
 babelstone	E52D	1912F	berlin toyo tianyige	image+text	0.990	
-babelstone	E52E	19130	berlin toyo beijing tianyige	image+text	0.996	
-babelstone	E530	18E15	berlin toyo tianyige	image+text	0.898	
-babelstone	E533	19132	berlin toyo tianyige	image+text	0.994	
-babelstone	E534	19133	berlin toyo tianyige	image+text	0.996	
+babelstone	E52E	19130	berlin toyo beijing tianyige	image+text	0.997	
+babelstone	E530	18E15	berlin toyo tianyige	image+text	0.908	
+babelstone	E533	19132	berlin toyo tianyige	image+text	0.995	
+babelstone	E534	19133	berlin toyo tianyige	image+text	0.997	
 babelstone	E535	19134	berlin	image+text	0.995	
 babelstone	E536	19135	berlin toyo beijing	image+text	0.996	
 babelstone	E537	19136	berlin toyo tianyige	image+text	0.993	
@@ -593,9 +593,9 @@ babelstone	E540	1913C	toyo	image+text	0.987
 babelstone	E543	1913D	berlin tianyige	image+text	0.990	
 babelstone	E544	1913E	berlin	image+text	0.997	
 babelstone	E545	1913F	berlin tianyige	image+text	0.999	
-babelstone	E549	19141	berlin toyo tianyige	image+text	0.989	
+babelstone	E549	19141	berlin toyo tianyige	image+text	0.995	
 babelstone	E54A	19142	berlin toyo tianyige	image+text	0.998	
-babelstone	E54D	19144	berlin tianyige	image+text	0.995	
+babelstone	E54D	19144	berlin tianyige	image+text	0.998	
 babelstone	E551	19146	berlin toyo tianyige	image+text	0.997	
 babelstone	E552	19147	berlin toyo tianyige	image+text	0.997	
 babelstone	E553	19148	berlin toyo tianyige	image+text	0.996	
@@ -604,23 +604,23 @@ babelstone	E559	1914B	berlin toyo beijing	image+text	0.995
 babelstone	E55B	1914D	toyo	image+text	0.991	
 babelstone	E55E	19150	berlin toyo tianyige	image+text	0.998	
 babelstone	E55F	19151	berlin	image+text	0.985	
-babelstone	E560	19152	berlin toyo tianyige	image+text	0.990	
+babelstone	E560	19152	berlin toyo tianyige	image+text	0.998	
 babelstone	E562	19154	berlin tianyige	image+text	0.978	
 babelstone	E564	19155	berlin toyo tianyige	image+text	0.997	
 babelstone	E567	19157	berlin toyo tianyige	image+text	0.995	
 babelstone	E568	19158	berlin tianyige	image+text	0.991	
 babelstone	E569	19159	berlin toyo tianyige	image+text	0.987	
 babelstone	E56A	1915A	berlin tianyige	image+text	0.996	
-babelstone	E56B	1915B	berlin toyo beijing tianyige	image+text	0.955	
+babelstone	E56B	1915B	berlin toyo beijing tianyige	image+text	0.994	
 babelstone	E56C	1915C	berlin	image+text	0.998	
 babelstone	E570	1915D	berlin tianyige	image+text	0.988	
 babelstone	E571	1915E	berlin toyo beijing tianyige	image+text	0.992	
 babelstone	E572	1915F	berlin	image+text	0.909	
-babelstone	E573	19160	berlin tianyige	image+text	0.816	
+babelstone	E573	19160	berlin tianyige	image+text	0.982	
 babelstone	E575	19162	beijing	image+text	0.902	
 babelstone	E577	19164	beijing	image+text	0.990	
-babelstone	E578	19165	berlin toyo	image+text	0.970	
-babelstone	E57A	19166	berlin tianyige	image+text	0.981	
+babelstone	E578	19165	berlin toyo	image+text	0.998	
+babelstone	E57A	19166	berlin tianyige	image+text	0.998	
 babelstone	E580	19169	berlin	image+text	0.976	
 babelstone	E581	1916A	berlin	image+text	0.988	
 babelstone	E58B	19171	berlin	image+text	0.996	
@@ -629,17 +629,17 @@ babelstone	E592	19177	berlin	image+text	0.989
 babelstone	E596	19179	berlin toyo beijing	image+text	0.992	
 babelstone	E597	1917A	beijing	image+text	0.980	
 babelstone	E59C	19162	berlin toyo	image+text	0.942	
-babelstone	E59D	1917D	berlin tianyige	image+text	0.980	
+babelstone	E59D	1917D	berlin tianyige	image+text	0.991	
 babelstone	E59E	1917E	berlin tianyige	image+text	0.985	
 babelstone	E5A0	1917F	berlin toyo tianyige	image+text	0.993	
 babelstone	E5A1	19180	berlin	image+text	0.989	
 babelstone	E5A3	19182	berlin toyo tianyige	image+text	0.999	
-babelstone	E5A5	19184	berlin toyo tianyige	image+text	0.995	
+babelstone	E5A5	19184	berlin toyo tianyige	image+text	0.998	
 babelstone	E5A8	19188	berlin	image+text	0.980	
-babelstone	E5AA	19187	berlin	image	0.998	draft row in N5207 Table 6 leads to 19191
+babelstone	E5AA	19187	berlin	image	0.998	
 babelstone	E5AD	1918A	berlin	image+text	0.951	
-babelstone	E5AE	1918B	berlin toyo tianyige	image+text	0.982	
-babelstone	E5AF	1918C	berlin tianyige	image+text	0.911	
+babelstone	E5AE	1918B	berlin toyo tianyige	image+text	0.996	
+babelstone	E5AF	1918C	berlin tianyige	image+text	0.991	
 babelstone	E5B1	1918E	berlin toyo beijing tianyige	image+text	0.992	
 babelstone	E601	19024	berlin	image+text	0.995	
 babelstone	E602	190AF	berlin tianyige	image+text	0.980	
@@ -647,28 +647,28 @@ babelstone	E603	18E90	berlin	image+text	0.985
 babelstone	E604	18E67	berlin	image+text	0.909	
 babelstone	E605	19030	berlin	image+text	0.997	
 babelstone	E606	18F39	berlin tianyige	image+text	0.994	
-babelstone	E607	1917B	berlin toyo tianyige	image+text	0.978	
+babelstone	E607	1917B	berlin toyo tianyige	image+text	0.997	
 babelstone	E608	19094	berlin toyo tianyige	image+text	0.997	
 babelstone	E609	1917A	berlin toyo tianyige	image+text	0.994	
 babelstone	E60A	18F2E	berlin toyo tianyige	image+text	0.992	
 babelstone	E60B	18FEF	berlin toyo tianyige	image+text	0.994	
 babelstone	E60C	18FA8	berlin toyo tianyige	image+text	0.995	
 babelstone	E60D	19175	berlin toyo tianyige	image+text	0.999	
-babelstone	E60F	18E6E	berlin tianyige	image+text	0.930	
+babelstone	E60F	18E6E	berlin tianyige	image+text	0.994	
 babelstone	E610	18ECD	berlin toyo tianyige	image+text	0.993	
 babelstone	E612	18F27	berlin tianyige	image+text	0.997	
-babelstone	E613	18F61	berlin tianyige	image+text	0.979	
+babelstone	E613	18F61	berlin tianyige	image+text	0.986	
 babelstone	E614	18FC5	berlin toyo tianyige	image+text	0.992	
-babelstone	E615	18FED	berlin tianyige	image+text	0.919	
+babelstone	E615	18FED	berlin tianyige	image+text	0.930	
 babelstone	E616	18FEE	berlin toyo tianyige	image+text	0.938	
 babelstone	E617	18FF0	berlin tianyige	image+text	0.988	
 babelstone	E619	19002	berlin toyo	image+text	0.997	
 babelstone	E61A	1900C	berlin toyo tianyige	image+text	0.991	
 babelstone	E61B	19015	berlin tianyige	image+text	0.980	
 babelstone	E61D	19111	berlin toyo tianyige	image+text	0.998	
-babelstone	E61E	18F8A	berlin toyo tianyige	image+text	0.956	
+babelstone	E61E	18F8A	berlin toyo tianyige	image+text	0.994	
 babelstone	E620	19164	berlin toyo	image+text	0.995	
-babelstone	E621	18FDA	berlin tianyige	image+text	0.938	
+babelstone	E621	18FDA	berlin tianyige	image+text	0.990	
 babelstone	E622	18F26	berlin toyo tianyige	image+text	0.982	
 babelstone	E623	190B5	berlin toyo tianyige	image+text	0.991	
 babelstone	E624	19019	berlin tianyige	image+text	0.988	
@@ -676,9 +676,9 @@ babelstone	E625	1905A	berlin	image+text	0.992
 babelstone	E626	19118	berlin toyo tianyige	image+text	0.998	
 babelstone	E627	1910C	berlin toyo tianyige	image+text	0.998	
 babelstone	E628	1917C	berlin tianyige	image+text	0.983	
-babelstone	E629	1911B	berlin tianyige	image+text	0.920	
+babelstone	E629	1911B	berlin tianyige	image+text	0.992	
 babelstone	E62A	1911D	berlin	image+text	0.870	
-babelstone	E62B	19097	berlin tianyige	image+text	0.961	
+babelstone	E62B	19097	berlin tianyige	image+text	0.987	
 babelstone	E62C	19112	berlin toyo tianyige	image+text	0.990	
 babelstone	E62D	19127	berlin tianyige	image+text	0.947	
 babelstone	E62E	19018	berlin toyo tianyige	image+text	0.997	
@@ -688,15 +688,15 @@ babelstone	E632	18FA9	berlin toyo tianyige	image+text	0.994
 babelstone	E633	190D9	berlin tianyige	image+text	0.993	
 babelstone	E634	190B0	berlin tianyige	image+text	0.999	
 babelstone	E635	18FAF	berlin tianyige	image+text	0.997	
-babelstone	E636	190CB	berlin toyo tianyige	image+text	0.995	
+babelstone	E636	190CB	berlin toyo tianyige	image+text	0.997	
 babelstone	E637	1918E	berlin	image+text	0.902	
-babelstone	E638	1912C	berlin tianyige	image+text	0.959	
-babelstone	E63A	19084	berlin tianyige	image+text	0.981	
-babelstone	E63B	18E87	berlin tianyige	text		
+babelstone	E638	1912C	berlin tianyige	image+text	0.979	
+babelstone	E63A	19084	berlin tianyige	image+text	0.991	
+babelstone	E63B		berlin tianyige	miswriting		N5207 Table 6 Note 21: scribal miswriting of U+E0BF (18E79) in goro; not in N5261R Table 4
 babelstone	E63C	19066	berlin toyo tianyige	image+text	0.994	
-babelstone	E63E	190CF	berlin toyo	image+text	0.992	
+babelstone	E63E	190CF	berlin toyo	image+text	0.998	
 babelstone	E63F	19191	toyo	image+text	0.996	
-babelstone	E640	18F9B	berlin toyo tianyige	image+text	0.985	
+babelstone	E640	18F9B	berlin toyo tianyige	image+text	0.986	
 babelstone	E641	1909F	berlin	image+text	0.994	
 babelstone	E643	18F3B	berlin tianyige	image+text	0.998	
 babelstone	E644	18F3B	toyo	image+text	0.932	
@@ -708,16 +708,16 @@ babelstone	E65F	18EF3	berlin toyo tianyige	image+text	0.994
 babelstone	E660	190B1	berlin	image+text	0.985	
 babelstone	E661	18E3D	berlin toyo tianyige	image+text	0.997	
 babelstone	E662	18E3C	berlin toyo tianyige	image+text	0.998	
-babelstone	E663	18F20	berlin tianyige	image+text	0.984	
+babelstone	E663	18F20	berlin tianyige	image+text	0.986	
 babelstone	E664	18F21	berlin	image+text	0.923	
 babelstone	E665	18F0A	berlin tianyige	image+text	0.995	
 babelstone	E666	18F0C	berlin	image+text	0.995	
 babelstone	E667	18F0B	berlin toyo tianyige	image+text	0.997	
 babelstone	E668	19122	berlin toyo tianyige	image+text	0.999	
-babelstone	E669	19123	berlin tianyige	image+text	0.986	
-babelstone	E66A	19059	berlin toyo tianyige	image+text	0.819	
-babelstone	E66B	190A6	berlin toyo tianyige	image+text	0.994	
-babelstone	E66C	1904F	berlin tianyige	image+text	0.932	
+babelstone	E669	19123	berlin tianyige	image+text	0.992	
+babelstone	E66A	19059	berlin toyo tianyige	image+text	0.995	
+babelstone	E66B	190A6	berlin toyo tianyige	image+text	0.997	
+babelstone	E66C	1904F	berlin tianyige	image+text	0.983	
 babelstone	E66D	19057	berlin toyo tianyige	image+text	0.980	
 babelstone	E66E	18F23	berlin toyo	image+text	0.996	
 babelstone	E66F	190FB	berlin toyo tianyige	image+text	0.997	
@@ -726,23 +726,23 @@ babelstone	E672	18E59	berlin tianyige	image+text	0.989
 babelstone	E673	18E43	berlin tianyige	image+text	0.992	
 babelstone	E674	18FD4	berlin toyo	image+text	0.994	
 babelstone	E675	18FC7	toyo	image+text	0.978	
-babelstone	E676	190A3	berlin tianyige	image+text	0.900	
+babelstone	E676	190A3	berlin tianyige	image+text	0.981	
 babelstone	E677	18E74	berlin	image+text	0.990	
 babelstone	E678	18E07	berlin toyo tianyige	image+text	0.989	
-babelstone	E679	18EF5	berlin tianyige	image+text	0.940	
+babelstone	E679	18EF5	berlin tianyige	image+text	0.987	
 babelstone	E67A	18F47	berlin toyo tianyige	image+text	0.996	
 babelstone	E67B	18F0E	berlin tianyige	image+text	0.990	
-babelstone	E67C	18F8E	berlin toyo tianyige	image+text	0.973	
+babelstone	E67C	18F8E	berlin toyo tianyige	image+text	0.991	
 babelstone	E67D	18F35	berlin	image+text	0.893	
 babelstone	E67E	18F25	berlin toyo	image+text	0.982	
 babelstone	E67F	1902F	berlin	image+text	0.983	
 babelstone	E680	18E10	berlin	image+text	0.988	
 babelstone	E681	18ED2	berlin toyo tianyige	image+text	0.997	
-babelstone	E682	1916B	berlin tianyige	image+text	0.964	
+babelstone	E682	1916B	berlin tianyige	image+text	0.997	
 babelstone	E683	1913A	berlin	image+text	0.994	
 babelstone	E684	18E45	berlin toyo tianyige	image+text	0.993	
 babelstone	E685	18FA4	berlin toyo tianyige	image+text	0.998	
-babelstone	E686		berlin toyo tianyige	unmapped		no glyph in Table 4 clears the match; Table 6 text allows 18EFB 18EFE 18F63
+babelstone	E686	18F63	berlin toyo tianyige	image+text	0.995	
 babelstone	E687	18E23	berlin	image+text	0.990	
 babelstone	E688	19060	berlin	image+text	0.996	
 babelstone	E689	19065	berlin tianyige	image+text	0.990	
@@ -750,27 +750,27 @@ babelstone	E68A	19081	berlin tianyige	image+text	0.928
 babelstone	E68B	18EB6	berlin toyo tianyige	image+text	0.988	
 babelstone	E68C	18F0F	berlin toyo tianyige	image+text	0.998	
 babelstone	E68D	1916F	berlin tianyige	image+text	0.997	
-babelstone	E68E	1903E	berlin toyo tianyige	image+text	0.973	
+babelstone	E68E	1903E	berlin toyo tianyige	image+text	0.984	
 babelstone	E68F	19068	berlin tianyige	image+text	0.961	
 babelstone	E690	18F1A	berlin toyo tianyige	image+text	0.993	
 babelstone	E691	18F5C	berlin toyo tianyige	image+text	0.991	
 babelstone	E692	190C5	berlin tianyige	image+text	0.992	
-babelstone	E693	1906C	berlin tianyige	image+text	0.988	
-babelstone	E694	18FB0	berlin tianyige	image+text	0.989	
+babelstone	E693	1906C	berlin tianyige	image+text	0.996	
+babelstone	E694	18FB0	berlin tianyige	image+text	0.992	
 babelstone	E695	1911F	berlin	image+text	0.994	
 babelstone	E696	19121	berlin tianyige	image+text	0.995	
-babelstone	E697	18F10	berlin toyo tianyige	image+text	0.988	
+babelstone	E697	18F10	berlin toyo tianyige	image+text	0.991	
 babelstone	E698	1909C	berlin toyo tianyige	image+text	0.989	
-babelstone	E699	1909E	berlin toyo tianyige	text		
-babelstone	E69A	1909F	berlin toyo tianyige	text		
-babelstone	E69B	190A2	berlin tianyige	image+text	0.987	
+babelstone	E699	1909E	berlin toyo tianyige	image+text	0.991	
+babelstone	E69A	1909F	berlin toyo tianyige	image+text	0.998	
+babelstone	E69B	190A2	berlin tianyige	image+text	0.990	
 babelstone	E69C	190A1	berlin tianyige	image+text	0.998	
 babelstone	E69D	18F0D	toyo	image+text	0.931	
 babelstone	E69E	18EE7	berlin	image+text	0.998	
 babelstone	E69F	18E91	berlin toyo tianyige	image+text	0.993	
 babelstone	E6AA	18FAF	toyo	image+text	0.996	
-babelstone	E6F2		berlin	unmapped		no glyph in Table 4 clears the match; Table 6 text allows 18FC7 18FC8
-babelstone	E6F3		toyo	unmapped		no glyph in Table 4 clears the match
+babelstone	E6F2	18FC7	berlin	image+text	0.803	
+babelstone	E6F3		toyo	unmapped		only in Jurchen Toyo Bunko; absent from N5207 Table 6 and N5261R Table 4
 babelstone	E6F4		toyo tianyige	font-specific		tianyige=18F70 toyo=1905C
 babelstone	E6F5	18E2B	tianyige	image+text	0.997	
 babelstone	E6F6	18E79	tianyige	image+text	0.932	

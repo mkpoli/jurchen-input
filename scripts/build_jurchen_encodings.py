@@ -56,6 +56,11 @@ MATCH = 0.8
 CP = re.compile(r'1[89][0-9A-F]{3}')
 XREF = re.compile(r'X-\d{4}')
 ENTRY = re.compile(r'\d{3}-\d{2}\*?')
+# Documented reasons for BabelStone scan-font code points with no Unicode 18 character in N5261R Table 4.
+UNMAPPED_NOTES = {
+    'E63B': ('miswriting', 'N5207 Table 6 Note 21: scribal miswriting of U+E0BF (18E79) in goro; not in N5261R Table 4'),
+    'E6F3': ('unmapped', 'only in Jurchen Toyo Bunko; absent from N5207 Table 6 and N5261R Table 4'),
+}
 
 
 def fetch(url):
@@ -115,8 +120,16 @@ def table6_text(document):
         found = spans(page)
         if not any(s['text'].strip() == 'Hua' for s in found) or not any('C/P' in s['text'] for s in found):
             continue
+        # Stop at the footnote separator rule so footnote text does not leak into the last table row.
+        footnote_y = min(
+            (g['rect'].y0 for g in page.get_drawings()
+             if g['rect'].x0 < 40 and 100 <= g['rect'].width <= 200 and g['rect'].height < 2 and g['rect'].y0 > 200),
+            default=float('inf'),
+        )
         current = None
         for s in found:
+            if s['origin'][1] >= footnote_y:
+                continue
             text = s['text'].strip()
             if CP.fullmatch(text) and s['origin'][0] < 100:
                 current = text
@@ -204,14 +217,20 @@ def match_glyphs(document, banks):
         for info in page.get_image_info():
             box = info['bbox']
             x, y = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
-            column = next((name for name, low, high in columns if low <= x < high), None)
-            if not column:
+            col_match = next(((name, low, high) for name, low, high in columns if low <= x < high), None)
+            if not col_match:
                 continue
+            column, low, high = col_match
             above = max((r for r in rules if r <= y), default=None)
             below = min((r for r in rules if r > y), default=None)
             row = [cp for at, cp in points if above is not None and below is not None and above <= at < below]
-            vector = normal(ink[int(box[1] * scale):int(box[3] * scale) + 1, int(box[0] * scale):int(box[2] * scale) + 1])
-            if vector is None or len(row) != 1:
+            if len(row) != 1:
+                continue
+            # Clip to the cell bounds so an image box that extends past its column does not grab a neighbor glyph.
+            x0, x1 = max(box[0], low), min(box[2], high)
+            y0, y1 = max(box[1], above), min(box[3], below)
+            vector = normal(ink[int(y0 * scale):int(y1 * scale) + 1, int(x0 * scale):int(x1 * scale) + 1])
+            if vector is None:
                 continue
             matrix, codes = banks[column]
             similarity = matrix @ vector
@@ -310,8 +329,11 @@ def main():
             legacy.append(('babelstone', code, text[0], fonts, 'text', '', ''))
             babelstone[text[0]].append(code)
         else:
-            note = 'no glyph in Table 4 clears the match' + (f'; Table 6 text allows {" ".join(text)}' if text else '')
-            legacy.append(('babelstone', code, '', fonts, 'unmapped', '', note))
+            evidence, note = UNMAPPED_NOTES.get(
+                code,
+                ('unmapped', 'no glyph in Table 4 clears the match' + (f'; Table 6 text allows {" ".join(text)}' if text else '')),
+            )
+            legacy.append(('babelstone', code, '', fonts, evidence, '', note))
 
     # N5207 lists three pairs of X-references under one code point: the font draws them alike.
     by_zhzk = collections.defaultdict(list)
