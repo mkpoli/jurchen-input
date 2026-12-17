@@ -3,6 +3,7 @@
   import { db } from '../lib/db.svelte.js'
   import { ix, siglumName } from '../lib/index.js'
   import { i18n, t } from '../lib/i18n.svelte.js'
+  import { COMMUNITY_LABEL, communityUrl } from '../lib/community.js'
   import { MARK } from '../lib/script.js'
 </script>
 
@@ -75,7 +76,7 @@
     <p class="ui-prose">{t('about.kept')}</p>
   </section>
 
-  <footer class="about-foot ui-hint">{t('about.footer')} <a href="https://github.com/mkpoli/jurchen-input">github.com/mkpoli/jurchen-input</a></footer>
+  <footer class="about-foot ui-hint">{t('about.footer')} <a href="https://github.com/mkpoli/jurchen-input">github.com/mkpoli/jurchen-input</a> · <a href={communityUrl(i18n.locale)} target="_blank" rel="noopener noreferrer">{COMMUNITY_LABEL}</a></footer>
 </article>
 
 <style>
