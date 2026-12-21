@@ -87,9 +87,9 @@ Manchu script. Only the 30 characters whose value Unicode records have one.
 - **Jurchen Small.** Its nine Private Use code points overlap the scan fonts' range and are a different script, encoded in Unicode's Khitan Small Script block. They are not tabulated here.
 ## Character origins
 
-`data/etymology/origins.tsv` holds only what a source states of a named character: 37 characters. Everything else on the card says no source is available, which says nothing about whether one exists in print.
+`data/etymology/origins.tsv` holds only what a source states of a named character: 38 characters. Everything else on the card says no source is available, which says nothing about whether one exists in print.
 
-- **Jin and Jin 1980, pp. 56–57** gives 37 pairs of a Chinese character and a handwritten Jurchen form with its reading. Each form was tied to a code point by its reading and its shape, and the numerals also by Unicode's numeric values; the tie is this site's work. 29 are recorded. Eight are left out, for no reading match or no clear shape: 南, 京, 其, 何, 太, 五, 志 and 先.
+- **Jin and Jin 1980, pp. 56–58** gives 37 pairs of a Chinese character and a handwritten Jurchen form with its reading on pp. 56–57 (29 recorded; eight left out for no reading match or no clear shape: 南, 京, 其, 何, 太, 五, 志 and 先). On pp. 57–58 it lists characters shared with or altered from Khitan large-script forms, explicitly tracing `U+18EEC` (reading `fo`, *fon* ‘時’) to Khitan `U+E039` (`po`/`pho`, Liu and Wang 2004 #110). Each tie to a code point is this site's work.
 - **Table 3 of N5261R** names its four characters by code point.
 - **Kiyose's figures** print glyphs with a Chinese gloss and no code point. Each was tied to a code point through West's index of Jin 1984, gloss and page leading to a reading, and the glyph then compared by eye with the Alari form. The tie is this site's work. U+18E16 differs most: the figure has the semi-cursive Ming form N5261R describes.
 - **Left out of Kiyose's figures:** 金 and 枝, where the index leads to a character with another shape, and 生, 未, 蒙 and 太, where it leads to none. His 春夏秋冬, 東西南北 and bun/bitxə examples are also out, for lack of a reliable tie to a code point; the seasons and directions are quoted as printed on the Khitan page, without code points.
