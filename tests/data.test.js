@@ -182,7 +182,7 @@ describe('character origins', () => {
     expect(ix.origins.get('\u{18F7A}')?.map(origin => origin.work)).toEqual(['n5261r', 'kiyose', 'kiyose', 'jinjin1980_p57', 'jinjin1980'])
     expect(ix.origins.get('\u{190BD}')).toEqual([{ relation: 'chinese-sound', source: '舍', work: 'jinjin1980', counterpart: '' }])
     expect(ix.origins.get('\u{18EEC}')).toEqual([{ relation: 'khitan-altered', source: '時', work: 'jinjin1980_p58', counterpart: '\uE039' }])
-    expect(ix.origins.get('\u{18FBD}')).toEqual([{ relation: 'khitan-altered', source: 'ʃi', work: 'jinjin1980_p58', counterpart: '\uE157' }])
+    expect(ix.origins.get('\u{18FBD}')).toEqual([{ relation: 'khitan-sound', source: 'ʃi', work: 'jinjin1980_p58', counterpart: '\uE157' }])
     const readings = { '18F7A': 'inəŋgi', '190FA': 'bia', 19049: 'əmu', '1904A': 'dʒo', '18E16': 'abxa', 19012: 'ania', 19171: 'tasxa', '18EDB': 'bəje', '18F65': 'mudu', '1906F': 'nialma', '1907C': 'dondi', '190FB': 'duli', 19182: 'xutu', '18EEC': 'fo', '18FBD': 'ʃï' }
     expect(ix.origins.size).toBe(39)
     // The book's numerals agree with Unicode's numeric values.
