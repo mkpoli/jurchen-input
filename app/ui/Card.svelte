@@ -38,6 +38,7 @@
     kiyose: { label: 'card.origin.cite.kiyose', url: 'https://www.chikyukotobamura.org/muse/wr_easia_9.html' },
     west2012: { label: 'card.origin.cite.west2012', url: 'https://www.babelstone.co.uk/Blog/2012/12/one-to-twenty-in-jurchen-khitan-and-lute.html' },
     jinjin1980: { label: 'card.origin.cite.jinjin1980', url: 'https://archive.org/download/Khitan-et-Jurchen-languages/%E5%A5%B3%E7%9C%9F%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E7%A0%94%E7%A9%B6.pdf#page=67' },
+    jinjin1980_p58: { label: 'card.origin.cite.jinjin1980_p58', url: 'https://archive.org/download/Khitan-et-Jurchen-languages/%E5%A5%B3%E7%9C%9F%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E7%A0%94%E7%A9%B6.pdf#page=69' },
   })
   /** The works a Manchu word is cited to. */
   const MANCHU_WORKS = /** @type {Record<string, { label: string, url: string }>} */ ({
