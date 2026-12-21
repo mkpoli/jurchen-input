@@ -79,9 +79,11 @@ def main():
                      for row in csv.DictReader(source_file, delimiter='\t')]
     assert len(encodings) == 914
     with ORIGINS.open(encoding='utf-8', newline='') as source_file:
-        origins = [[chr(int(row['unicode'], 16)), row['relation'], row['source_char'], row['work']]
+        origins = [[chr(int(row['unicode'], 16)), row['relation'], row['source_char'], row['work'],
+                    chr(int(row['khitan_pua'], 16)) if row.get('khitan_pua') else '']
                    for row in csv.DictReader(source_file, delimiter='\t')]
     assert all(0x18E00 <= ord(char) <= 0x19191 for char, *_ in origins)
+    assert all(not pua or 0xE000 <= ord(pua) <= 0xE6FF for *_, pua in origins)
     with MANCHU.open(encoding='utf-8', newline='') as source_file:
         manchu = [[chr(int(row['unicode'], 16)), row['manchu'], row['script'], row['work']]
                   for row in csv.DictReader(source_file, delimiter='\t')]

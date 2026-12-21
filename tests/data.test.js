@@ -178,12 +178,13 @@ describe('syllable chart', () => {
 
 describe('character origins', () => {
   test('hold only cited statements about characters with these readings', () => {
-    expect(ix.origins.get('\u{19049}')).toEqual([{ relation: 'jin-identical', source: '一', work: 'n5261r' }, { relation: 'chinese-meaning', source: '一', work: 'jinjin1980' }])
-    expect(ix.origins.get('\u{18F7A}')?.map(origin => origin.work)).toEqual(['n5261r', 'kiyose', 'kiyose', 'jinjin1980'])
-    expect(ix.origins.get('\u{190BD}')).toEqual([{ relation: 'chinese-sound', source: '舍', work: 'jinjin1980' }])
-    expect(ix.origins.get('\u{18EEC}')).toEqual([{ relation: 'khitan-altered', source: '時', work: 'jinjin1980_p58' }])
-    const readings = { '18F7A': 'inəŋgi', '190FA': 'bia', 19049: 'əmu', '1904A': 'dʒo', '18E16': 'abxa', 19012: 'ania', 19171: 'tasxa', '18EDB': 'bəje', '18F65': 'mudu', '1906F': 'nialma', '1907C': 'dondi', '190FB': 'duli', 19182: 'xutu', '18EEC': 'fo' }
-    expect(ix.origins.size).toBe(38)
+    expect(ix.origins.get('\u{19049}')).toEqual([{ relation: 'jin-identical', source: '一', work: 'n5261r', counterpart: '' }, { relation: 'chinese-meaning', source: '一', work: 'jinjin1980', counterpart: '' }])
+    expect(ix.origins.get('\u{18F7A}')?.map(origin => origin.work)).toEqual(['n5261r', 'kiyose', 'kiyose', 'jinjin1980_p57', 'jinjin1980'])
+    expect(ix.origins.get('\u{190BD}')).toEqual([{ relation: 'chinese-sound', source: '舍', work: 'jinjin1980', counterpart: '' }])
+    expect(ix.origins.get('\u{18EEC}')).toEqual([{ relation: 'khitan-altered', source: '時', work: 'jinjin1980_p58', counterpart: '\uE039' }])
+    expect(ix.origins.get('\u{18FBD}')).toEqual([{ relation: 'khitan-sound', source: 'ʃi', work: 'jinjin1980_p58', counterpart: '\uE157' }])
+    const readings = { '18F7A': 'inəŋgi', '190FA': 'bia', 19049: 'əmu', '1904A': 'dʒo', '18E16': 'abxa', 19012: 'ania', 19171: 'tasxa', '18EDB': 'bəje', '18F65': 'mudu', '1906F': 'nialma', '1907C': 'dondi', '190FB': 'duli', 19182: 'xutu', '18EEC': 'fo', '18FBD': 'ʃï' }
+    expect(ix.origins.size).toBe(39)
     // The book's numerals agree with Unicode's numeric values.
     for (const [source, value] of [['三', 3], ['六', 6], ['九', 9], ['十', 10], ['百', 100], ['萬', 10000]]) {
       const char = ix.numerals.get(value)

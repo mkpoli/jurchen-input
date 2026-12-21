@@ -6,8 +6,8 @@ import { foldReading } from './reading.js'
 /** References from before Unicode 18, each list space-separated. @typedef {{ jin1984: string[], xrefs: string[], babelstone: string[], zhzk: string[], draft: string[] }} Encodings */
 /** The sigla of one glyph form and the Table 4 page that prints it. @typedef {{ sources: string[], page: number }} FormSource */
 /** A siglum's name in the languages the site writes. @typedef {{ hant: string, hans: string, en: string }} Siglum */
-/** @typedef {{ unicode: string, table: { name: string, version: string, sha256: string }, rows: [string, number, number, string, string | null, number | null][], radicals: string[], codes: [string, string][], origins: [string, string, string, string][], encodings: [string, string, string, string, string, string][], manchu: [string, string, string, string][], variantSources: [string, number, string[], number][], sigla: [string, string, string, string][] }} Records */
-/** What a source says about where a character comes from. @typedef {{ relation: string, source: string, work: string }} Origin */
+/** @typedef {{ unicode: string, table: { name: string, version: string, sha256: string }, rows: [string, number, number, string, string | null, number | null][], radicals: string[], codes: [string, string][], origins: [string, string, string, string, string][], encodings: [string, string, string, string, string, string][], manchu: [string, string, string, string][], variantSources: [string, number, string[], number][], sigla: [string, string, string, string][] }} Records */
+/** What a source says about where a character comes from. @typedef {{ relation: string, source: string, work: string, counterpart: string }} Origin */
 /** A Manchu word for the same number: its Möllendorff letters, its Manchu script, and the work it comes from. @typedef {{ latin: string, script: string, work: string }} Manchu */
 
 export const ix = {
@@ -45,7 +45,7 @@ export function fill(records) {
   for (const list of ix.forms.values()) list.sort(order)
   ix.readings = [...ix.entries.values()].filter(entry => entry.reading).map(entry => ({ char: entry.char, raw: entry.reading, folded: foldReading(entry.reading) }))
   ix.origins = new Map()
-  for (const [char, relation, source, work] of records.origins) ix.origins.set(char, [...(ix.origins.get(char) ?? []), { relation, source, work }])
+  for (const [char, relation, source, work, counterpart = ''] of records.origins) ix.origins.set(char, [...(ix.origins.get(char) ?? []), { relation, source, work, counterpart }])
   ix.manchu = new Map(records.manchu.map(([char, latin, script, work]) => [char, { latin, script, work }]))
   ix.formSources = new Map()
   for (const [code, selector, sources, page] of records.variantSources) {
