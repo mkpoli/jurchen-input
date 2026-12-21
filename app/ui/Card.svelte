@@ -38,6 +38,7 @@
     kiyose: { label: 'card.origin.cite.kiyose', url: 'https://www.chikyukotobamura.org/muse/wr_easia_9.html' },
     west2012: { label: 'card.origin.cite.west2012', url: 'https://www.babelstone.co.uk/Blog/2012/12/one-to-twenty-in-jurchen-khitan-and-lute.html' },
     jinjin1980: { label: 'card.origin.cite.jinjin1980', url: 'https://archive.org/download/Khitan-et-Jurchen-languages/%E5%A5%B3%E7%9C%9F%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E7%A0%94%E7%A9%B6.pdf#page=67' },
+    jinjin1980_p57: { label: 'card.origin.cite.jinjin1980_p57', url: 'https://archive.org/download/Khitan-et-Jurchen-languages/%E5%A5%B3%E7%9C%9F%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E7%A0%94%E7%A9%B6.pdf#page=68' },
     jinjin1980_p58: { label: 'card.origin.cite.jinjin1980_p58', url: 'https://archive.org/download/Khitan-et-Jurchen-languages/%E5%A5%B3%E7%9C%9F%E8%AF%AD%E8%A8%80%E6%96%87%E5%AD%97%E7%A0%94%E7%A9%B6.pdf#page=69' },
   })
   /** The works a Manchu word is cited to. */
@@ -156,7 +157,7 @@
         {#if origins.length || entry.numeric !== null}
           <ul class="origins">
             {#each origins as origin (`${origin.relation}${origin.work}`)}
-              <li>{t(`card.origin.${origin.relation}`, { char: origin.source })} <a href={WORKS[origin.work].url}>{t(WORKS[origin.work].label)}</a></li>
+              <li>{#if origin.counterpart}<span class="khitan-glyph" title={codePoint(origin.counterpart)}>{origin.counterpart}</span>{/if}{t(`card.origin.${origin.relation}`, { char: origin.source })} <a href={WORKS[origin.work].url}>{t(WORKS[origin.work].label)}</a></li>
             {/each}
             {#if entry.numeric !== null}
               <li>{t('card.origin.numeral')} <a href={WORKS.kiyose.url}>{t(WORKS.kiyose.label)}</a>, <a href={WORKS.west2012.url}>{t(WORKS.west2012.label)}</a></li>
@@ -279,6 +280,7 @@
   .ref{padding:1px 4px;border:0;border-radius:var(--ui-radius-xs);background:none;color:inherit;font:inherit}
   .ref:hover{background:var(--ui-color-surface-hover)}
   .origins{display:grid;gap:var(--ui-space-xs);margin:0;padding-inline-start:1.1em;font-size:var(--ui-text-sm);line-height:var(--ui-leading-normal)}
+  .khitan-glyph{display:inline-block;margin-inline-end:.3em;font-family:'BabelStone Khitan Large',serif;font-size:1.45em;line-height:1;vertical-align:-.14em}
   .form-sources{border-collapse:collapse;inline-size:100%;font-size:var(--ui-text-sm)}
   .form-sources tr + tr{border-top:1px solid var(--ui-color-border)}
   .form-sources tr[data-open]{background:var(--ui-color-accent-soft)}
