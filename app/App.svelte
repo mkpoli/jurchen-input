@@ -209,6 +209,8 @@
             <a href="/about" title={t('nav.sources.hint')} onclick={event => nav(event, 'about')}>{t('nav.sources')}</a>
             ·
             <a href={communityUrl(i18n.locale)} target="_blank" rel="noopener noreferrer">{COMMUNITY_LABEL}</a>
+            ·
+            <a href="#feedback" data-feedback-open data-feedback-label>Feedback</a>
           </footer>
         {/if}
       </main>
