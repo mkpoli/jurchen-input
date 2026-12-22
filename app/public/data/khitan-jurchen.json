@@ -6,6 +6,7 @@
     "gloss": "天",
     "work": "kiyose",
     "khitan": "E000",
+    "khitanReading": "then",
     "liuWang": 163
   },
   {
@@ -15,6 +16,7 @@
     "gloss": "天",
     "work": "jinjin1980_p58",
     "khitan": "E000",
+    "khitanReading": "then",
     "liuWang": 163
   },
   {
@@ -24,6 +26,7 @@
     "gloss": "年",
     "work": "kiyose",
     "khitan": "E018",
+    "khitanReading": "ɑi",
     "liuWang": 53
   },
   {
@@ -33,6 +36,7 @@
     "gloss": "年",
     "work": "jinjin1980_p58",
     "khitan": "E018",
+    "khitanReading": "ɑi",
     "liuWang": 53
   },
   {
@@ -42,6 +46,7 @@
     "gloss": "日",
     "work": "kiyose",
     "khitan": "E0C9",
+    "khitanReading": "mek",
     "liuWang": 130
   },
   {
@@ -51,6 +56,7 @@
     "gloss": "日",
     "work": "jinjin1980_p57",
     "khitan": "E0C9",
+    "khitanReading": "mek",
     "liuWang": 130
   },
   {
@@ -76,6 +82,7 @@
     "gloss": "龍",
     "work": "kiyose",
     "khitan": "E0FF",
+    "khitanReading": "pu",
     "liuWang": 22
   },
   {
@@ -85,6 +92,7 @@
     "gloss": "人",
     "work": "kiyose",
     "khitan": "E00A",
+    "khitanReading": "khu",
     "liuWang": 106
   },
   {
@@ -110,6 +118,7 @@
     "gloss": "福",
     "work": "kiyose",
     "khitan": "E034",
+    "khitanReading": "lɑ",
     "liuWang": 68
   },
   {
@@ -119,6 +128,7 @@
     "gloss": "時",
     "work": "jinjin1980_p58",
     "khitan": "E039",
+    "khitanReading": "pho",
     "liuWang": 110
   },
   {
@@ -128,6 +138,7 @@
     "gloss": "ʃi",
     "work": "jinjin1980_p58",
     "khitan": "E157",
+    "khitanReading": "ʃi",
     "liuWang": 55
   },
   {

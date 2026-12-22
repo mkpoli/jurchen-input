@@ -6,9 +6,9 @@ import { foldReading } from './reading.js'
 /** References from before Unicode 18, each list space-separated. @typedef {{ jin1984: string[], xrefs: string[], babelstone: string[], zhzk: string[], draft: string[] }} Encodings */
 /** The sigla of one glyph form and the Table 4 page that prints it. @typedef {{ sources: string[], page: number }} FormSource */
 /** A siglum's name in the languages the site writes. @typedef {{ hant: string, hans: string, en: string }} Siglum */
-/** @typedef {{ unicode: string, table: { name: string, version: string, sha256: string }, rows: [string, number, number, string, string | null, number | null][], radicals: string[], codes: [string, string][], origins: [string, string, string, string, string, number | null][], encodings: [string, string, string, string, string, string][], manchu: [string, string, string, string][], variantSources: [string, number, string[], number][], sigla: [string, string, string, string][] }} Records */
-/** What a source says about where a character comes from. @typedef {{ relation: string, source: string, work: string, counterpart: string, liuWang: number | null }} Origin */
-/** A paired Khitan large-script and Jurchen character from the shared correspondence table. @typedef {{ char: string, gloss: string, counterpart: string, pua: string, liuWang: number | null, items: Origin[] }} KhitanPair */
+/** @typedef {{ unicode: string, table: { name: string, version: string, sha256: string }, rows: [string, number, number, string, string | null, number | null][], radicals: string[], codes: [string, string][], origins: [string, string, string, string, string, number | null, string][], encodings: [string, string, string, string, string, string][], manchu: [string, string, string, string][], variantSources: [string, number, string[], number][], sigla: [string, string, string, string][] }} Records */
+/** What a source says about where a character comes from. @typedef {{ relation: string, source: string, work: string, counterpart: string, liuWang: number | null, khitanReading: string }} Origin */
+/** A cited Khitan–Jurchen correspondence entry from the shared table. @typedef {{ char: string, gloss: string, counterpart: string, pua: string, liuWang: number | null, khitanReading: string, items: Origin[] }} KhitanPair */
 /** A Manchu word for the same number: its Möllendorff letters, its Manchu script, and the work it comes from. @typedef {{ latin: string, script: string, work: string }} Manchu */
 
 export const ix = {
@@ -49,14 +49,14 @@ export function fill(records) {
   ix.origins = new Map()
   /** @type {Map<string, KhitanPair>} */
   const pairMap = new Map()
-  for (const [char, relation, source, work, counterpart = '', liuWang = null] of records.origins) {
-    const origin = { relation, source, work, counterpart, liuWang }
+  for (const [char, relation, source, work, counterpart = '', liuWang = null, khitanReading = ''] of records.origins) {
+    const origin = { relation, source, work, counterpart, liuWang, khitanReading }
     ix.origins.set(char, [...(ix.origins.get(char) ?? []), origin])
-    if (counterpart) {
-      const pua = (counterpart.codePointAt(0) ?? 0).toString(16).toUpperCase().padStart(4, '0')
+    if (relation.startsWith('khitan')) {
+      const pua = counterpart ? (counterpart.codePointAt(0) ?? 0).toString(16).toUpperCase().padStart(4, '0') : ''
       const key = `${char}:${pua}`
       let pair = pairMap.get(key)
-      if (!pair) pairMap.set(key, pair = { char, gloss: source, counterpart, pua, liuWang, items: [] })
+      if (!pair) pairMap.set(key, pair = { char, gloss: source, counterpart, pua, liuWang, khitanReading, items: [] })
       pair.items.push(origin)
     }
   }

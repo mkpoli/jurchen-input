@@ -81,7 +81,7 @@ def main():
                      for row in csv.DictReader(source_file, delimiter='\t')]
     assert len(encodings) == 914
     with ORIGINS.open(encoding='utf-8', newline='') as source_file:
-        origins = [[chr(int(row['unicode'], 16)), row['relation'], row['source_char'], row['work'], '', None]
+        origins = [[chr(int(row['unicode'], 16)), row['relation'], row['source_char'], row['work'], '', None, '']
                    for row in csv.DictReader(source_file, delimiter='\t')]
     khitan_links = []
     with KHITAN_JURCHEN.open(encoding='utf-8', newline='') as source_file:
@@ -90,12 +90,13 @@ def main():
             assert code in CHARS, row
             assert row['jurchen_reading'] == (source[code].get('kJURC_NCReading') or ''), row
             pua = row['khitan_pua']
+            k_reading = row['khitan_reading']
             lw = int(row['liu_wang_no']) if row['liu_wang_no'] else None
             if pua:
                 assert 0xE000 <= int(pua, 16) <= 0xE6FF, row
             else:
-                assert lw is None, row
-            origins.append([chr(code), row['relation'], row['gloss'], row['work'], chr(int(pua, 16)) if pua else '', lw])
+                assert lw is None and not k_reading, row
+            origins.append([chr(code), row['relation'], row['gloss'], row['work'], chr(int(pua, 16)) if pua else '', lw, k_reading])
             entry = {
                 'jurchen': row['jurchen_unicode'],
                 'reading': row['jurchen_reading'],
@@ -105,11 +106,13 @@ def main():
             }
             if pua:
                 entry['khitan'] = pua
+            if k_reading:
+                entry['khitanReading'] = k_reading
             if lw is not None:
                 entry['liuWang'] = lw
             khitan_links.append(entry)
     assert all(0x18E00 <= ord(char) <= 0x19191 for char, *_ in origins)
-    assert all(not pua or 0xE000 <= ord(pua) <= 0xE6FF for _c, _r, _s, _w, pua, _lw in origins)
+    assert all(not pua or 0xE000 <= ord(pua) <= 0xE6FF for _c, _r, _s, _w, pua, _lw, _kr in origins)
     with MANCHU.open(encoding='utf-8', newline='') as source_file:
         manchu = [[chr(int(row['unicode'], 16)), row['manchu'], row['script'], row['work']]
                   for row in csv.DictReader(source_file, delimiter='\t')]

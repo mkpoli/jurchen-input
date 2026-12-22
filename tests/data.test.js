@@ -178,12 +178,13 @@ describe('syllable chart', () => {
 
 describe('character origins', () => {
   test('hold only cited statements about characters with these readings', () => {
-    expect(ix.origins.get('\u{19049}')).toEqual([{ relation: 'jin-identical', source: '一', work: 'n5261r', counterpart: '', liuWang: null }, { relation: 'chinese-meaning', source: '一', work: 'jinjin1980', counterpart: '', liuWang: null }])
+    expect(ix.origins.get('\u{19049}')).toEqual([{ relation: 'jin-identical', source: '一', work: 'n5261r', counterpart: '', liuWang: null, khitanReading: '' }, { relation: 'chinese-meaning', source: '一', work: 'jinjin1980', counterpart: '', liuWang: null, khitanReading: '' }])
     expect(ix.origins.get('\u{18F7A}')?.map(origin => origin.work)).toEqual(['n5261r', 'kiyose', 'jinjin1980', 'kiyose', 'jinjin1980_p57'])
-    expect(ix.origins.get('\u{190BD}')).toEqual([{ relation: 'chinese-sound', source: '舍', work: 'jinjin1980', counterpart: '', liuWang: null }])
-    expect(ix.origins.get('\u{18EEC}')).toEqual([{ relation: 'khitan-altered', source: '時', work: 'jinjin1980_p58', counterpart: '\uE039', liuWang: 110 }])
-    expect(ix.origins.get('\u{18FBD}')).toEqual([{ relation: 'khitan-sound', source: 'ʃi', work: 'jinjin1980_p58', counterpart: '\uE157', liuWang: 55 }])
-    expect(ix.khitanPairs).toHaveLength(11)
+    expect(ix.origins.get('\u{190BD}')).toEqual([{ relation: 'chinese-sound', source: '舍', work: 'jinjin1980', counterpart: '', liuWang: null, khitanReading: '' }])
+    expect(ix.origins.get('\u{18EEC}')).toEqual([{ relation: 'khitan-altered', source: '時', work: 'jinjin1980_p58', counterpart: '\uE039', liuWang: 110, khitanReading: 'pho' }])
+    expect(ix.origins.get('\u{18FBD}')).toEqual([{ relation: 'khitan-sound', source: 'ʃi', work: 'jinjin1980_p58', counterpart: '\uE157', liuWang: 55, khitanReading: 'ʃi' }])
+    expect(ix.khitanPairs).toHaveLength(14)
+    expect(ix.khitanPairs.filter(p => p.pua)).toHaveLength(11)
     expect(khitanLink('\uE000', 163)).toBe('https://khitan.mkpo.li/large?q=E000')
     expect(khitanLink('\uE0C6', null)).toBe('https://khitan.mkpo.li/jurchen#E0C6')
     const readings = { '18F7A': 'inəŋgi', '190FA': 'bia', 19049: 'əmu', '1904A': 'dʒo', '18E16': 'abxa', 19012: 'ania', 19171: 'tasxa', '18EDB': 'bəje', '18F65': 'mudu', '1906F': 'nialma', '1907C': 'dondi', '190FB': 'duli', 19182: 'xutu', '18EEC': 'fo', '18FBD': 'ʃï' }
