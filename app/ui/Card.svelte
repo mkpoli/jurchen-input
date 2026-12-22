@@ -157,7 +157,7 @@
         {#if origins.length || entry.numeric !== null}
           <ul class="origins">
             {#each origins as origin (`${origin.relation}${origin.work}`)}
-              <li>{#if origin.counterpart}<a class="khitan-glyph" href={khitanLink(origin.counterpart, origin.liuWang)} target="_blank" rel="noreferrer" title={`${codePoint(origin.counterpart)} · ${t('khitan.onKhitanSite')}`}>{origin.counterpart}</a>{/if}{t(`card.origin.${origin.relation}`, { char: origin.source })} <a href={WORKS[origin.work].url}>{t(WORKS[origin.work].label)}</a></li>
+              <li>{#if origin.counterpart}<a class="khitan-glyph" href={khitanLink(origin.counterpart, origin.liuWang)} target="_blank" rel="noreferrer" title={`${codePoint(origin.counterpart)}${origin.khitanReading ? ` (${origin.khitanReading})` : ''} · ${t('khitan.onKhitanSite')}`}>{origin.counterpart}</a>{/if}{t(`card.origin.${origin.relation}`, { char: origin.source })} <a href={WORKS[origin.work].url}>{t(WORKS[origin.work].label)}</a></li>
             {/each}
             {#if entry.numeric !== null}
               <li>{t('card.origin.numeral')} <a href={WORKS.kiyose.url}>{t(WORKS.kiyose.label)}</a>, <a href={WORKS.west2012.url}>{t(WORKS.west2012.label)}</a></li>
