@@ -1,7 +1,7 @@
 import { describe, expect, test, beforeAll } from 'bun:test'
 import { gunzipSync } from 'node:zlib'
 import { readFileSync } from 'node:fs'
-import { fill, ix, radicalNumber } from '../app/lib/index.js'
+import { fill, ix, khitanLink, radicalNumber } from '../app/lib/index.js'
 import { baseOf, clusters, codePoint, fromParam, isRadical, lastCluster, readSource, toParam, variantOf } from '../app/lib/script.js'
 import { byCode, byCodePoint, byNumber, byReference, jurchenIn, nextLetters } from '../app/lib/search.js'
 import { foldQuery, foldReading, searchReadings } from '../app/lib/reading.js'
@@ -178,11 +178,14 @@ describe('syllable chart', () => {
 
 describe('character origins', () => {
   test('hold only cited statements about characters with these readings', () => {
-    expect(ix.origins.get('\u{19049}')).toEqual([{ relation: 'jin-identical', source: '一', work: 'n5261r', counterpart: '' }, { relation: 'chinese-meaning', source: '一', work: 'jinjin1980', counterpart: '' }])
-    expect(ix.origins.get('\u{18F7A}')?.map(origin => origin.work)).toEqual(['n5261r', 'kiyose', 'kiyose', 'jinjin1980_p57', 'jinjin1980'])
-    expect(ix.origins.get('\u{190BD}')).toEqual([{ relation: 'chinese-sound', source: '舍', work: 'jinjin1980', counterpart: '' }])
-    expect(ix.origins.get('\u{18EEC}')).toEqual([{ relation: 'khitan-altered', source: '時', work: 'jinjin1980_p58', counterpart: '\uE039' }])
-    expect(ix.origins.get('\u{18FBD}')).toEqual([{ relation: 'khitan-sound', source: 'ʃi', work: 'jinjin1980_p58', counterpart: '\uE157' }])
+    expect(ix.origins.get('\u{19049}')).toEqual([{ relation: 'jin-identical', source: '一', work: 'n5261r', counterpart: '', liuWang: null }, { relation: 'chinese-meaning', source: '一', work: 'jinjin1980', counterpart: '', liuWang: null }])
+    expect(ix.origins.get('\u{18F7A}')?.map(origin => origin.work)).toEqual(['n5261r', 'kiyose', 'jinjin1980', 'kiyose', 'jinjin1980_p57'])
+    expect(ix.origins.get('\u{190BD}')).toEqual([{ relation: 'chinese-sound', source: '舍', work: 'jinjin1980', counterpart: '', liuWang: null }])
+    expect(ix.origins.get('\u{18EEC}')).toEqual([{ relation: 'khitan-altered', source: '時', work: 'jinjin1980_p58', counterpart: '\uE039', liuWang: 110 }])
+    expect(ix.origins.get('\u{18FBD}')).toEqual([{ relation: 'khitan-sound', source: 'ʃi', work: 'jinjin1980_p58', counterpart: '\uE157', liuWang: 55 }])
+    expect(ix.khitanPairs).toHaveLength(11)
+    expect(khitanLink('\uE000', 163)).toBe('https://khitan.mkpo.li/large?q=E000')
+    expect(khitanLink('\uE0C6', null)).toBe('https://khitan.mkpo.li/jurchen#E0C6')
     const readings = { '18F7A': 'inəŋgi', '190FA': 'bia', 19049: 'əmu', '1904A': 'dʒo', '18E16': 'abxa', 19012: 'ania', 19171: 'tasxa', '18EDB': 'bəje', '18F65': 'mudu', '1906F': 'nialma', '1907C': 'dondi', '190FB': 'duli', 19182: 'xutu', '18EEC': 'fo', '18FBD': 'ʃï' }
     expect(ix.origins.size).toBe(39)
     // The book's numerals agree with Unicode's numeric values.

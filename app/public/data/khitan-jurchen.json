@@ -1,0 +1,154 @@
+[
+  {
+    "jurchen": "18E16",
+    "reading": "abxa",
+    "relation": "khitan",
+    "gloss": "天",
+    "work": "kiyose",
+    "khitan": "E000",
+    "liuWang": 163
+  },
+  {
+    "jurchen": "18E16",
+    "reading": "abxa",
+    "relation": "khitan-altered",
+    "gloss": "天",
+    "work": "jinjin1980_p58",
+    "khitan": "E000",
+    "liuWang": 163
+  },
+  {
+    "jurchen": "19012",
+    "reading": "ania",
+    "relation": "khitan",
+    "gloss": "年",
+    "work": "kiyose",
+    "khitan": "E018",
+    "liuWang": 53
+  },
+  {
+    "jurchen": "19012",
+    "reading": "ania",
+    "relation": "khitan-altered",
+    "gloss": "年",
+    "work": "jinjin1980_p58",
+    "khitan": "E018",
+    "liuWang": 53
+  },
+  {
+    "jurchen": "18F7A",
+    "reading": "inəŋgi",
+    "relation": "khitan",
+    "gloss": "日",
+    "work": "kiyose",
+    "khitan": "E0C9",
+    "liuWang": 130
+  },
+  {
+    "jurchen": "18F7A",
+    "reading": "inəŋgi",
+    "relation": "khitan-altered",
+    "gloss": "日",
+    "work": "jinjin1980_p57",
+    "khitan": "E0C9",
+    "liuWang": 130
+  },
+  {
+    "jurchen": "190FA",
+    "reading": "bia",
+    "relation": "khitan",
+    "gloss": "月",
+    "work": "kiyose",
+    "khitan": "E0C6"
+  },
+  {
+    "jurchen": "190FA",
+    "reading": "bia",
+    "relation": "khitan-altered",
+    "gloss": "月",
+    "work": "jinjin1980_p57",
+    "khitan": "E0C6"
+  },
+  {
+    "jurchen": "18F65",
+    "reading": "mudu",
+    "relation": "khitan",
+    "gloss": "龍",
+    "work": "kiyose",
+    "khitan": "E0FF",
+    "liuWang": 22
+  },
+  {
+    "jurchen": "1906F",
+    "reading": "nialma",
+    "relation": "khitan",
+    "gloss": "人",
+    "work": "kiyose",
+    "khitan": "E00A",
+    "liuWang": 106
+  },
+  {
+    "jurchen": "1907C",
+    "reading": "dondi",
+    "relation": "khitan",
+    "gloss": "聽",
+    "work": "kiyose",
+    "khitan": "E47C"
+  },
+  {
+    "jurchen": "190FB",
+    "reading": "duli",
+    "relation": "khitan",
+    "gloss": "中",
+    "work": "kiyose",
+    "khitan": "E345"
+  },
+  {
+    "jurchen": "19182",
+    "reading": "xutu",
+    "relation": "khitan",
+    "gloss": "福",
+    "work": "kiyose",
+    "khitan": "E034",
+    "liuWang": 68
+  },
+  {
+    "jurchen": "18EEC",
+    "reading": "fo",
+    "relation": "khitan-altered",
+    "gloss": "時",
+    "work": "jinjin1980_p58",
+    "khitan": "E039",
+    "liuWang": 110
+  },
+  {
+    "jurchen": "18FBD",
+    "reading": "ʃï",
+    "relation": "khitan-sound",
+    "gloss": "ʃi",
+    "work": "jinjin1980_p58",
+    "khitan": "E157",
+    "liuWang": 55
+  },
+  {
+    "jurchen": "1904A",
+    "reading": "dʒo",
+    "relation": "khitan-altered",
+    "gloss": "二",
+    "work": "jinjin1980_p57"
+  },
+  {
+    "jurchen": "19129",
+    "reading": "ilan",
+    "relation": "khitan-altered",
+    "gloss": "三",
+    "work": "jinjin1980_p57"
+  },
+  {
+    "jurchen": "18E4F",
+    "reading": "dʒua",
+    "relation": "khitan-altered",
+    "gloss": "十",
+    "work": "jinjin1980_p57"
+  }
+]
