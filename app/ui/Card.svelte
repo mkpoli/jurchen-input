@@ -2,7 +2,7 @@
   // Everything recorded about the open character, arranged around using it: the actions come first,
   // then what helps a reader confirm it is the one they mean, then the characters near it.
   import { db } from '../lib/db.svelte.js'
-  import { ix, entryOf, radicalNumber, readingOf, siglumName } from '../lib/index.js'
+  import { ix, entryOf, khitanLink, radicalNumber, readingOf, siglumName } from '../lib/index.js'
   import { baseOf, codePoint, isRadical, MARK, readSource, variantOf } from '../lib/script.js'
   import G from './G.svelte'
   import { route, link } from '../lib/route.svelte.js'
@@ -157,7 +157,7 @@
         {#if origins.length || entry.numeric !== null}
           <ul class="origins">
             {#each origins as origin (`${origin.relation}${origin.work}`)}
-              <li>{#if origin.counterpart}<span class="khitan-glyph" title={codePoint(origin.counterpart)}>{origin.counterpart}</span>{/if}{t(`card.origin.${origin.relation}`, { char: origin.source })} <a href={WORKS[origin.work].url}>{t(WORKS[origin.work].label)}</a></li>
+              <li>{#if origin.counterpart}<a class="khitan-glyph" href={khitanLink(origin.counterpart, origin.liuWang)} target="_blank" rel="noreferrer" title={`${codePoint(origin.counterpart)} · ${t('khitan.onKhitanSite')}`}>{origin.counterpart}</a>{/if}{t(`card.origin.${origin.relation}`, { char: origin.source })} <a href={WORKS[origin.work].url}>{t(WORKS[origin.work].label)}</a></li>
             {/each}
             {#if entry.numeric !== null}
               <li>{t('card.origin.numeral')} <a href={WORKS.kiyose.url}>{t(WORKS.kiyose.label)}</a>, <a href={WORKS.west2012.url}>{t(WORKS.west2012.label)}</a></li>
@@ -280,7 +280,8 @@
   .ref{padding:1px 4px;border:0;border-radius:var(--ui-radius-xs);background:none;color:inherit;font:inherit}
   .ref:hover{background:var(--ui-color-surface-hover)}
   .origins{display:grid;gap:var(--ui-space-xs);margin:0;padding-inline-start:1.1em;font-size:var(--ui-text-sm);line-height:var(--ui-leading-normal)}
-  .khitan-glyph{display:inline-block;margin-inline-end:.3em;font-family:'BabelStone Khitan Large',serif;font-size:1.45em;line-height:1;vertical-align:-.14em}
+  .khitan-glyph{display:inline-block;margin-inline-end:.3em;padding:0 3px;border-radius:var(--ui-radius-xs);color:inherit;text-decoration:none;font-family:'BabelStone Khitan Large',serif;font-size:1.45em;line-height:1;vertical-align:-.14em}
+  .khitan-glyph:hover{background:var(--ui-color-surface-hover)}
   .form-sources{border-collapse:collapse;inline-size:100%;font-size:var(--ui-text-sm)}
   .form-sources tr + tr{border-top:1px solid var(--ui-color-border)}
   .form-sources tr[data-open]{background:var(--ui-color-accent-soft)}

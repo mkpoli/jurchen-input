@@ -10,6 +10,7 @@
   const SITES = [
     { id: 'atlas', href: 'https://glyphatlas.org/', logo: '/sites/glyph-atlas.svg', name: 'Glyph Atlas' },
     { id: 'tangut', href: 'https://tangut.mkpo.li/', logo: '/sites/tangut.svg', name: 'Tangut Input' },
+    { id: 'khitan', href: 'https://khitan.mkpo.li/', logo: '/sites/khitan.svg', name: 'Khitan Input' },
     { id: 'jurchen', href: '/', logo: '/favicon.svg', name: 'Jurchen Input' },
     { id: 'han', href: 'https://han.mkpo.li/', logo: '/sites/han.svg', name: 'Han Input' },
     { id: 'ids', href: 'https://ids.mkpo.li/', logo: '/sites/ids.svg', name: 'IDS Workshop' },

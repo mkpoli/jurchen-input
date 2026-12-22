@@ -1,24 +1,16 @@
 <script>
   // What the Jurchen script took from the Khitan large script, as far as a cited source goes: the
-  // nine characters Kiyose sets beside a Khitan form, and the four directions his other figure gives.
+  // cited Khitan–Jurchen pairs from the shared table, Kiyose's nine-character figure, and the four
+  // directions his other figure gives.
   import { db } from '../lib/db.svelte.js'
-  import { readingOf } from '../lib/index.js'
+  import { ix, khitanLink, readingOf } from '../lib/index.js'
+  import { codePoint } from '../lib/script.js'
+  import { choose } from '../lib/ui.svelte.js'
   import { t } from '../lib/i18n.svelte.js'
 
   const ready = $derived(db.status === 'ready')
-
-  /** The nine of Kiyose's figure, with the Chinese gloss the figure prints above them. */
-  const NINE = [
-    { char: '\u{18E16}', gloss: '天' },
-    { char: '\u{19012}', gloss: '年' },
-    { char: '\u{18F7A}', gloss: '日' },
-    { char: '\u{190FA}', gloss: '月' },
-    { char: '\u{18F65}', gloss: '龍' },
-    { char: '\u{1906F}', gloss: '人' },
-    { char: '\u{1907C}', gloss: '聽' },
-    { char: '\u{190FB}', gloss: '中' },
-    { char: '\u{19182}', gloss: '福' },
-  ]
+  const pairs = $derived(ready ? ix.khitanPairs : [])
+  const nine = $derived(pairs.filter(pair => pair.items.some(item => item.work === 'kiyose')))
 
   /** The four directions as Kiyose writes them: a stem and a suffix, two characters in all. */
   const DIRECTIONS = [
@@ -36,6 +28,44 @@
   </header>
 
   <section class="ui-section">
+    <h2 class="ui-label">{t('khitan.pairsTitle')}</h2>
+    <div class="ui-table-wrap pairs-wrap"><table class="ui-table pairs-table">
+      <thead>
+        <tr>
+          <th>{t('khitan.gloss')}</th>
+          <th>{t('khitan.khitan')}</th>
+          <th>{t('khitan.jurchen')}</th>
+          <th>{t('khitan.reading')}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {#each pairs as pair (`${pair.char}:${pair.pua}`)}
+          <tr>
+            <th scope="row" class="gloss ui-serif">{pair.gloss}</th>
+            <td>
+              <a class="glyph-link khitan-glyph" href={khitanLink(pair.counterpart, pair.liuWang)} target="_blank" rel="noreferrer" title={`${codePoint(pair.counterpart)} · ${t('khitan.onKhitanSite')}`}>
+                {pair.counterpart}
+              </a>
+              <span class="ui-mono cp">U+{pair.pua}</span>
+            </td>
+            <td>
+              <button class="glyph-link jurchen-glyph ui-script" type="button" lang="juc" onclick={() => choose(pair.char)} title={codePoint(pair.char)}>
+                {pair.char}
+              </button>
+              <span class="ui-mono cp">{codePoint(pair.char)}</span>
+            </td>
+            <td class="reading-cell">{readingOf(pair.char)}</td>
+          </tr>
+        {/each}
+      </tbody>
+    </table></div>
+    <p class="ui-hint">
+      {t('khitan.readingNote')}
+      <a href="https://khitan.mkpo.li/jurchen" target="_blank" rel="noreferrer">{t('khitan.onKhitanSite')} ↗</a>
+    </p>
+  </section>
+
+  <section class="ui-section">
     <h2 class="ui-label">{t('khitan.nineTitle')}</h2>
     <p class="ui-prose">{t('khitan.nineLead')}</p>
 
@@ -48,15 +78,14 @@
     </figure>
 
     <ul class="nine">
-      {#each NINE as item (item.char)}
+      {#each nine as item (item.char)}
         <li class="tile">
           <span class="gloss ui-serif" lang="zh-Hant">{item.gloss}</span>
-          <span class="glyph ui-script" lang="juc">{item.char}</span>
-          <span class="reading">{ready ? readingOf(item.char) : ''}</span>
+          <button class="tile-btn glyph ui-script" type="button" lang="juc" onclick={() => choose(item.char)} title={codePoint(item.char)}>{item.char}</button>
+          <span class="reading">{readingOf(item.char)}</span>
         </li>
       {/each}
     </ul>
-    <p class="ui-hint">{t('khitan.readingNote')}</p>
   </section>
 
   <section class="ui-section">
@@ -109,9 +138,21 @@
   .plate figcaption{font-size:var(--ui-text-xs);line-height:1.5;color:var(--ui-color-ink-muted)}
   .plate figcaption a{color:inherit;text-underline-offset:2px}
 
+  .pairs-wrap{max-inline-size:640px}
+  .pairs-table{inline-size:100%}
+  .pairs-table th,.pairs-table td{vertical-align:middle}
+  .glyph-link{display:inline-flex;align-items:center;justify-content:center;padding:2px 6px;border:0;border-radius:var(--ui-radius-sm);background:none;color:inherit;text-decoration:none;cursor:pointer}
+  .glyph-link:hover{background:var(--ui-color-surface-hover)}
+  .khitan-glyph{font-family:'BabelStone Khitan Large',serif;font-size:34px;line-height:1.15}
+  .jurchen-glyph{font-size:34px;line-height:1.15}
+  .cp{margin-inline-start:var(--ui-space-2xs);font-size:var(--ui-text-2xs);color:var(--ui-color-ink-muted)}
+  .reading-cell{font-family:var(--ui-font-mono);font-size:var(--ui-text-xs);color:var(--ui-color-ink-soft)}
+
   .nine{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:var(--ui-space-xs);margin:0;padding:0;list-style:none}
   .tile{display:grid;justify-items:center;gap:1px;padding:var(--ui-space-sm) var(--ui-space-3xs);border:1px solid var(--ui-color-border);border-radius:var(--ui-radius-sm);background:var(--ui-color-surface)}
   .gloss{font-size:var(--ui-text-xs);color:var(--ui-color-ink-soft)}
+  .tile-btn{padding:0 4px;border:0;border-radius:var(--ui-radius-sm);background:none;color:inherit;cursor:pointer}
+  .tile-btn:hover{background:var(--ui-color-surface-hover)}
   .tile .glyph{font-size:40px;line-height:1.15}
   .reading{font-family:var(--ui-font-mono);font-size:10px;line-height:1.3;color:var(--ui-color-ink-muted);white-space:nowrap}
 
@@ -121,6 +162,7 @@
 
   .sources{display:grid;gap:var(--ui-space-xs);margin:0;padding:0;list-style:none;font-size:var(--ui-text-xs);line-height:1.5;color:var(--ui-color-ink-soft)}
   .sources a{color:inherit;text-underline-offset:2px}
+  .ui-hint a{color:inherit;text-underline-offset:2px}
 
   @media (max-width:900px){
     .nine{grid-template-columns:repeat(3,minmax(0,1fr))}
