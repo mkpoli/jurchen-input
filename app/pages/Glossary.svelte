@@ -103,7 +103,8 @@
       <li><a href={ARCHIVE} lang="zh-Hant">金光平、金啓孮《女真語言文字研究》，1980</a></li>
       <li><a href={ARCHIVE} lang="zh-Hant">金啓孮《女真文辭典》，1984</a></li>
       <li>Kiyose Gisaburo N., <cite>A Study of the Jurchen Language and Script</cite>, 1977</li>
-      <li lang="ja">愛新覚羅烏拉熙春『愛新覚羅烏拉熙春女真契丹学研究』松香堂書店，2009</li>
+      <li lang="ja">愛新覚羅烏拉熙春『愛新覚羅烏拉熙春女真契丹学研究』松香堂書店，2009（2009a）</li>
+      <li lang="ja">愛新覚羅烏拉熙春『明代の女真人―『女真訳語』から『永寧寺記碑』へ―』京都大学学術出版会，2009（2009b）</li>
     </ul>
   </section>
 </div>

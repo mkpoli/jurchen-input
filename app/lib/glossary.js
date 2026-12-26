@@ -13,7 +13,7 @@ export function cutAtHead({ head, text }) {
 }
 
 /** Letters as they are typed: no star, no length mark. @param {string} text */
-const plain = text => text.normalize('NFC').replace(/ū/g, 'u').replaceAll('*', '')
+const plain = text => text.normalize('NFC').replace(/[ūü]/g, 'u').replaceAll('*', '')
 
 /** A source writes j for /j/, so a typed j or y finds it. @param {string} reading @param {string} folded */
 const readsAs = (reading, folded) => foldQuery(plain(reading)).includes(folded) || foldReading(plain(reading)).includes(folded)

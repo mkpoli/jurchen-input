@@ -272,13 +272,15 @@ describe('the glossary of the 金史', () => {
     expect(heads('\u{18F18}\u{1917D}')).toEqual(['撒合輦'])
     expect(heads('huturi')).toEqual(['忽都'])
     expect(heads('*hūri')).toEqual(['阿虎里'])
+    expect(heads('紇石烈')).toEqual(['乞石烈'])
+    expect(heads('oton')).toEqual(['奧屯'])
     expect(heads('ulija')).toEqual(['兀顏'])
     expect(heads('*sahalian')).toEqual(['撒合輦'])
     expect(heads('zzz')).toEqual([])
   })
   test('narrows by section and by identification', () => {
     expect(heads('', '姓氏').length).toBe(31)
-    expect(heads('', '', true).length).toBe(35)
+    expect(heads('', '', true).length).toBe(44)
   })
   test('sets the scholars who give one spelling together', () => {
     const entry = entries.find(item => item.head === '撒合輦')
