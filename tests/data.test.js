@@ -271,6 +271,8 @@ describe('the glossary of the 金史', () => {
     expect(heads('按春')).toEqual(['桉春'])
     expect(heads('\u{18F18}\u{1917D}')).toEqual(['撒合輦'])
     expect(heads('huturi')).toEqual(['忽都'])
+    expect(heads('*hūri')).toEqual(['阿虎里'])
+    expect(heads('ulija')).toEqual(['兀顏'])
     expect(heads('*sahalian')).toEqual(['撒合輦'])
     expect(heads('zzz')).toEqual([])
   })

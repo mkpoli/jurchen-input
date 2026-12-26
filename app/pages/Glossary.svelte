@@ -42,7 +42,7 @@
       {/each}
     </div>
     <button type="button" class="ui-chip" aria-pressed={identified} onclick={() => { identified = !identified }}>{t('glossary.identified')}</button>
-    <span class="ui-count" role="status">{hits.length}</span>
+    <span class="ui-count" role="status">{entries ? hits.length : ''}</span>
   </div>
 
   {#if failed}<p class="ui-empty">{t('app.failed')}</p>
@@ -56,7 +56,7 @@
           {@const [before, head, after] = cutAtHead(entry)}
           <li class="entry">
             <div class="said">
-              <p class="text" lang="zh-Hant">{before}<b>{head}</b>{after}</p>
+              <p class="text" lang="zh-Hant">{before}<b class:first={!before}>{head}</b>{after}{#if entry.note}<span class="note">{entry.note}</span>{/if}</p>
               <p class="ui-hint">
                 <span lang="zh-Hant">卷135</span> {t('glossary.leaf', { leaf: entry.leaf })}
                 {#each entry.variants as [yuan, other] (yuan)}
@@ -68,21 +68,19 @@
               <ul class="identified">
                 {#each groupIdentifications(entry) as item (`${item.part}:${item.spelling}`)}
                   <li>
-                    {#if item.spelling}
-                      <span class="glyphs">
-                        {#each [...item.spelling] as char, i (i)}
+                    <span class="glyphs">
+                      {#each [...item.spelling] as char, i (i)}
                           <button type="button" class="glyph" class:open={route.c === char} title={codePoint(char)} onclick={() => choose(char)} ondblclick={() => put(char)}><G {char} /></button>
                         {/each}
-                      </span>
-                    {/if}
+                    </span>
                     <ul class="by">
                       {#each item.by as one, i (i)}
                         <li>
                           {#if item.part !== entry.head}<span lang="zh-Hant">{item.part}</span>{/if}
                           {#if one.reading}<span class="reading">{one.reading}</span>{/if}
-                          {#if one.gloss}<span lang="zh-Hant">「{one.gloss}」</span>{/if}
+                          {#if one.gloss}{#if one.source === 'kiyose1977'}<span lang="en">“{one.gloss}”</span>{:else}<span lang="zh-Hant">「{one.gloss}」</span>{/if}{/if}
                           {#if one.uncertain}<span class="uncertain">{t('glossary.uncertain')}</span>{/if}
-                          <span class="ui-hint">{t(`glossary.work.${one.source}`)}, {one.page.includes('–') ? 'pp.' : 'p.'}&nbsp;{one.page}{#if one.attested}{' · '}<span lang="zh-Hant">{one.attested}</span>{/if}</span>
+                          <span class="ui-hint">{t('glossary.cite', { work: t(`glossary.work.${one.source}`), page: one.page })}{#if one.attested}{' · '}<span lang="zh-Hant">{one.attested}</span>{/if}</span>
                         </li>
                       {/each}
                     </ul>
@@ -120,7 +118,9 @@
   .entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:var(--ui-space-xs) var(--ui-space-xl);padding-block:var(--ui-space-sm);border-block-end:1px solid var(--ui-color-border)}
   .said{display:grid;align-content:start;gap:2px;min-inline-size:0}
   .text{margin:0;font-size:var(--ui-text-md);line-height:1.6;color:var(--ui-color-ink-soft)}
-  .text b{margin-inline-end:.35em;font-weight:var(--ui-weight-semibold);color:var(--ui-color-ink)}
+  .text .first{margin-inline-end:.35em}
+  .note{margin-inline-start:.7em}
+  .text b{font-weight:var(--ui-weight-semibold);color:var(--ui-color-ink)}
   .said .ui-hint{margin:0}
   .variant{margin-inline-start:var(--ui-space-sm)}
   .variant [lang]{color:var(--ui-color-ink)}

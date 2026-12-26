@@ -261,6 +261,7 @@
   "glossary.leaf": "leaf {leaf}",
   "glossary.print1529": "1529 print:",
   "glossary.uncertain": "uncertain",
+  "glossary.cite": "{work}: {page}",
   "glossary.work.daoerji1983": "Daoerji and Hexige 1983",
   "glossary.work.jinjin1980": "Jin and Jin 1980",
   "glossary.work.jin1984": "Jin 1984",
@@ -345,7 +346,7 @@
   "about.originTitle": "Character origins",
   "about.origin": "Cards show what a cited source says of a named character. Where a source prints no code point, the link to one was made here.",
   "about.glossaryTitle": "Glossary of the 金史",
-  "about.glossary": "The 125 entries of the 金國語解 (『金史』卷135) are transcribed from the 元至正 print, as reproduced in the 百衲本, and compared with the 1529 print. The identifications are those of the works cited beside them. Where a work prints no code point, the link to one was made here.",
+  "about.glossary": "The 125 entries of the 金國語解 (『金史』卷135) are transcribed from the 元至正 print, as reproduced in the 百衲本, and compared with the 1529 print. The identifications are those of the works cited beside them. Where a work prints no code point, the link to one was made here by shape and reading.",
   "notFound.title": "Page not found",
   "notFound.body": "No page exists at this address.",
   "notFound.home": "Go to Find"

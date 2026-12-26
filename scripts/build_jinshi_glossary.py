@@ -19,7 +19,7 @@ entries = {}
 for row in table('entries'):
     if row['head'] not in row['text']:
         raise ValueError(f"entry {row['n']}: {row['head']} is not in its text")
-    entries[row['n']] = {'n': int(row['n']), 'section': row['section'], 'leaf': row['leaf'], 'head': row['head'], 'text': row['text'], 'variants': [], 'identifications': []}
+    entries[row['n']] = {'n': int(row['n']), 'section': row['section'], 'leaf': row['leaf'], 'head': row['head'], 'text': row['text'], **({'note': row['note']} if row['note'] else {}), 'variants': [], 'identifications': []}
 for row in table('variants'):
     entry = entries[row['n']]
     if row['yuan'] not in entry['text']:

@@ -105,13 +105,13 @@ Manchu script. Only the 30 characters whose value Unicode records have one.
 
 `data/jinshi_glossary/` holds three tables, joined by entry number.
 
-- **`entries.tsv`**: the 125 entries in the order of the book, with section, leaf, headword and the printed text, without punctuation. The prints agree line for line, so one leaf serves both. The text is that of the 至正 print. Its 百衲本 postscript counts 80 卷 of the original cutting and 55 recut; which of the two 卷135 is was not established. The changed transcriptions of the Qianlong revision are not used.
-- **`variants.tsv`**: readings of the 1529 print that differ. Differences of character form alone (无 and 無, 徧 and 遍, 強 and 强) and worn characters are left out.
-- **`identifications.tsv`**: a row for each scholar who identifies a word with Jurchen script. `spelling` holds the Jurchen characters, `attested` where the word stands, `page` the printed page. `status` is `uncertain` where the author is in doubt or finds the sounds far apart. 35 entries have a row. The books print no code points: each character was matched here by shape and reading, doubtful ones against Jin Qizong's dictionary.
+- **`entries.tsv`**: the 125 entries in the order of the book, with section, leaf, headword and the printed text, without punctuation. `note` holds a remark the book makes on two entries at once, after the second of them. The prints agree line for line, so one leaf serves both. The text is that of the 至正 print. Its 百衲本 postscript counts 80 卷 of the original cutting and 55 recut; which of the two 卷135 is was not established. The changed transcriptions of the Qianlong revision are not used.
+- **`variants.tsv`**: readings of the 1529 print that differ. Differences of character form alone (无 and 無, 強 and 强) and worn characters are left out.
+- **`identifications.tsv`**: a row for each scholar who identifies a word with Jurchen script. `spelling` holds the Jurchen characters, empty where they could not be read from the book, `attested` where the word stands, `page` the printed page. `status` is `uncertain` where the author is in doubt or finds the sounds far apart. 35 entries have a row. The surnames are identified through the meaning of the Chinese surname, as 蒲察, 李 “plum”. For 呵不哈, 田, Daoerji and Hexige (p. 61) take 田 as chosen for its sound, that of 天 “heaven”. The books print no code points: each character was matched here by shape and reading, doubtful ones against Jin Qizong's dictionary.
 
-散亦孛 is divided from 奇男子 as in the standard punctuation. Sun Bojun and Nie Hongyin (2008, p. 100) divide 散亦孛奇 from 男子.
+散亦孛 is divided from 奇男子 as in the standard punctuation. Sun Bojun 孫伯君 and Nie Hongyin 聶鴻音 (《契丹語研究》, 2008, p. 100) divide 散亦孛奇 from 男子.
 
-Two proposals are left out. Daoerji and Hexige set 粘罕 beside the word for heart and compare it with Manchu *niyaman* instead (p. 148), and say the sounds of 阿里喜 do not match (p. 144). Comparisons with Manchu alone, as many in Sun and Nie 2008, are left out too, since they name no Jurchen characters. Sun Bojun 2004 (《金代女真語》) and Watanabe 1931 were not consulted, so an entry without an identification may have one in print.
+Two proposals are left out. Daoerji and Hexige set 粘罕 beside the word for heart and compare it with Manchu *niyaman* instead (p. 148), and say the sounds of 阿里喜 do not match (p. 144). Comparisons with Manchu alone, as many in Sun and Nie 2008, are left out too, since they name no Jurchen characters. Sun Bojun’s 《金代女真語》 (2004) was not consulted, so an entry without an identification may have one in print.
 
 ## Found, not used
 

@@ -261,6 +261,7 @@
   "glossary.leaf": "{leaf}葉",
   "glossary.print1529": "1529年刊本：",
   "glossary.uncertain": "存疑",
+  "glossary.cite": "{work}，第{page}頁",
   "glossary.work.daoerji1983": "道爾吉、和希格1983",
   "glossary.work.jinjin1980": "金光平、金啓孮1980",
   "glossary.work.jin1984": "金啓孮1984",
@@ -345,7 +346,7 @@
   "about.originTitle": "字源",
   "about.origin": "字卡呈現所引文獻對各字的說明。文獻未標明碼位者，由本站將字形對應至碼位。",
   "about.glossaryTitle": "金國語解",
-  "about.glossary": "《金史》卷135金國語解共125條，據百衲本影印元至正刊本錄文，並與1529年刊本對校。比定均出自條目旁所引文獻。文獻未標明碼位者，由本站將字形對應至碼位。",
+  "about.glossary": "《金史》卷135金國語解共125條，據百衲本影印元至正刊本錄文，並與1529年刊本對校。比定均出自條目旁所引文獻。文獻未標明碼位者，由本站依字形與讀音對應至碼位。",
   "notFound.title": "找不到頁面",
   "notFound.body": "此網址沒有對應的頁面。",
   "notFound.home": "返回查找"
