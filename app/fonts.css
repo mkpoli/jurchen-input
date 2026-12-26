@@ -24,3 +24,12 @@
   font-display: swap;
   unicode-range: U+E000-E6FF;
 }
+
+/* One character of Plangothic P1, OFL 1.1: 𧹞, which the glossary of the 金史 has and most systems
+   cannot draw. */
+@font-face {
+  font-family: 'Plangothic Jinshi';
+  src: url('/fonts/PlangothicJinshi.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+27E5E;
+}

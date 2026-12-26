@@ -10,7 +10,7 @@ export const TIERS = /** @type {const} */ (['exact', 'begins', 'within'])
 
 /** @param {string} text */
 const common = text => text.toLowerCase().normalize('NFC')
-  .replace(/dʒ|ǰ/g, 'J').replace(/tʃ|č/g, 'C').replace(/ʃ|ɕ|š/g, 's').replace(/ʒ|ʑ/g, 'J').replace(/ə|ɛ/g, 'e').replace(/ï/g, 'i')
+  .replace(/dʒ|ʤ|ǰ/g, 'J').replace(/tʃ|č/g, 'C').replace(/ʃ|ɕ|š/g, 's').replace(/ʒ|ʑ/g, 'J').replace(/ə|ɛ/g, 'e').replace(/ï/g, 'i')
   .replace(/ŋ/g, 'ng').replace(/[xç]/g, 'h').replace(/[\s.()'’·-]/g, '')
 
 /** A reading as the search holds it. The source's j is /j/, kept apart from dʒ as y. @param {string} raw */

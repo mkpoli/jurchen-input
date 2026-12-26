@@ -43,6 +43,10 @@ export const PAGE_SEO = {
     title: 'Convert — Jurchen Input',
     description: 'Turn Jurchen text in the Private Use codes of older fonts into Unicode 18, and back, using tables drawn from the encoding proposals.',
   },
+  glossary: {
+    title: 'Glossary of the 金史 — Jurchen Input',
+    description: 'The 金國語解 at the end of the 金史: 125 Jurchen words explained in Chinese, with the Jurchen characters scholars identify them with.',
+  },
   khitan: {
     title: 'Khitan and Jurchen — Jurchen Input',
     description: 'Nine Jurchen characters set beside their Khitan large script forms, and what the sources say of the four directions.',

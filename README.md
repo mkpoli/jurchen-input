@@ -20,6 +20,8 @@ check its record, and put it into your text.
 - **Syllables**: the one-syllable readings laid out like a kana chart, by initial and rime.
 - **Transcribe**: the text with the reading of each character under it.
 - **Convert**: text in an older font's Private Use codes, turned into Unicode 18, and back.
+- **Glossary**: the 金國語解 at the end of the 金史, with the Jurchen characters scholars identify its
+  words with.
 
 The card of a character shows its code points, stroke code, variant forms, reading, numeric value,
 source reference and the source of each glyph form. A numeral's card also gives the Manchu word for
@@ -36,10 +38,14 @@ Every source, with what it gives and its terms, is in [`docs/materials.md`](docs
 - `data/variants/sources.tsv`, the source of every base form and variant, from Table 4 of N5261R,
   built by `scripts/build_variant_sources.py` from the proposal PDF. `sigla.tsv` names the sigla.
 - `app/data/jurchen-shapes.bin.gz`, pen lines for the drawing pad, built by `bun run build:shapes`.
+- `app/public/data/jinshi-glossary.json`, built by `bun run build:glossary` from
+  `data/jinshi_glossary/`.
 - `app/public/fonts/AlariXuwasunJurchen-Regular.woff2`, built by `bun run build:font` from the OFL
   font in `data/alari/`.
 - `app/public/fonts/NotoSansMongolian-Regular.woff2`, built by `bun run build:font:manchu` from the
   OFL font in `data/manchu/`.
+- `app/public/fonts/PlangothicJinshi.woff2`, the one character 𧹞 of Plangothic P1 V2.9.5795, under
+  the OFL.
 
 The reference font of the Unicode code charts is not used.
 
