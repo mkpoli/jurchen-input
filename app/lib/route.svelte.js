@@ -31,7 +31,10 @@ export const GROUPS = /** @type {const} */ ([
   },
   {
     label: 'nav.group.reference',
-    pages: [{ path: 'khitan', label: 'nav.khitan', hint: 'nav.khitan.hint' }],
+    pages: [
+      { path: 'glossary', label: 'nav.glossary', hint: 'nav.glossary.hint' },
+      { path: 'khitan', label: 'nav.khitan', hint: 'nav.khitan.hint' },
+    ],
   },
 ])
 

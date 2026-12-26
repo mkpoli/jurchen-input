@@ -16,6 +16,7 @@
       "/syllables", "/syllables/",
       "/transcribe", "/transcribe/",
       "/convert", "/convert/",
+      "/glossary", "/glossary/",
       "/khitan", "/khitan/",
       "/about", "/about/"
     ],

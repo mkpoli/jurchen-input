@@ -32,6 +32,8 @@
       <dd>{@html t('about.convert')}</dd>
       <dt>{t('about.originTitle')}</dt>
       <dd>{t('about.origin')}</dd>
+      <dt>{t('about.glossaryTitle')}</dt>
+      <dd>{t('about.glossary')}</dd>
       <dt>{t('about.missingTitle')}</dt>
       <dd>{t('about.missing')}</dd>
     </dl>

@@ -19,6 +19,7 @@
     "i18n": "x18n check --skip key-conflict",
     "verify": "bun run test && bun run check && bun run i18n",
     "build:data": "uv run scripts/build_jurchen_data.py",
+    "build:glossary": "uv run scripts/build_jinshi_glossary.py",
     "build:encodings": "uv run scripts/build_jurchen_encodings.py",
     "build:legacy-map": "uv run scripts/build_legacy_map.py",
     "build:shapes": "uv run scripts/build_jurchen_shapes.py",

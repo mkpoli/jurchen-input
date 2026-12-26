@@ -6,6 +6,7 @@ import { baseOf, clusters, codePoint, fromParam, isRadical, lastCluster, readSou
 import { byCode, byCodePoint, byNumber, byReference, jurchenIn, nextLetters } from '../app/lib/search.js'
 import { foldQuery, foldReading, searchReadings } from '../app/lib/reading.js'
 import { buildChart, cellKey, rimeGroup, syllablesOf } from '../app/lib/syllables.js'
+import { groupIdentifications, searchGlossary } from '../app/lib/glossary.js'
 import { indexShapes, parseShapes, rankShapes, SIZE } from '../app/lib/shape.js'
 
 const records = JSON.parse(gunzipSync(readFileSync('app/data/jurchen.json.gz')).toString())
@@ -247,5 +248,38 @@ describe('drawing search', () => {
       const top = rankShapes(index, drawn, { limit: 3 }).map(hit => hit.char)
       expect(top).toContain(char)
     }
+  })
+})
+
+describe('the glossary of the 金史', () => {
+  const entries = JSON.parse(readFileSync(new URL('../app/public/data/jinshi-glossary.json', import.meta.url), 'utf8'))
+  /** @param {string} query @param {string} [section] @param {boolean} [identified] */
+  const heads = (query, section, identified) => searchGlossary(entries, query, section, identified).map(entry => entry.head)
+  test('holds every entry once, each with its headword in its text', () => {
+    expect(entries.length).toBe(125)
+    expect(new Set(entries.map(entry => entry.head)).size).toBe(125)
+    expect(entries.every(entry => entry.text.includes(entry.head))).toBe(true)
+  })
+  test('every identification names a known character, its source and page', () => {
+    for (const item of entries.flatMap(entry => entry.identifications)) {
+      expect(item.source && item.page).toBeTruthy()
+      for (const char of item.spelling ?? '') expect(ix.entries.has(char)).toBe(true)
+    }
+  })
+  test('is found by Chinese, by the 1529 reading, by Jurchen and by reading', () => {
+    expect(heads('黧黑')).toEqual(['撒合輦'])
+    expect(heads('按春')).toEqual(['桉春'])
+    expect(heads('\u{18F18}\u{1917D}')).toEqual(['撒合輦'])
+    expect(heads('huturi')).toEqual(['忽都'])
+    expect(heads('*sahalian')).toEqual(['撒合輦'])
+    expect(heads('zzz')).toEqual([])
+  })
+  test('narrows by section and by identification', () => {
+    expect(heads('', '姓氏').length).toBe(31)
+    expect(heads('', '', true).length).toBe(35)
+  })
+  test('sets the scholars who give one spelling together', () => {
+    const entry = entries.find(item => item.head === '撒合輦')
+    expect(groupIdentifications(entry).map(group => group.by.length)).toEqual([2])
   })
 })
