@@ -308,6 +308,8 @@ describe('Jurchen records in Joseon sources', () => {
     expect(heads('澗水')).toEqual(['飛羅'])
     expect(heads('오랑캐')).toEqual(['兀良哈'])
     expect(heads('투먼')).toEqual(['豆漫'])
+    expect(heads('오동')).toEqual(['斡東'])
+    expect(heads('퉁컨')).toEqual(['童巾'])
     expect(heads('\u{18E3C}')).toEqual(['羅端'])
     expect(heads('tumen')).toEqual(['豆漫', '移闌豆漫'])
     expect(heads('bira')).toEqual(['飛羅'])

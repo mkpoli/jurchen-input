@@ -20,13 +20,13 @@ const plain = text => text.normalize('NFC').replace(/[ūü]/g, 'u').replaceAll('
 /** A source writes j for /j/, so a typed j or y finds it. @param {string} reading @param {string} folded */
 const readsAs = (reading, folded) => foldQuery(plain(reading)).includes(folded) || foldReading(plain(reading)).includes(folded)
 
-/** Strip Middle Korean side-dot tone marks so modern Hangul queries match 1447 spellings. @param {string} text */
-const stripHangulTones = text => text.replace(/[\u302E\u302F]/g, '').normalize('NFC')
+/** Strip Middle Korean tone marks and fold old final ᇰ (U+11F0) to modern ᆼ (U+11BC) for Hangul search. @param {string} text */
+const normalizeHangul = text => text.normalize('NFD').replace(/[\u302E\u302F]/g, '').replaceAll('\u11F0', '\u11BC').normalize('NFC')
 
 /** @param {JoseonEntry[]} entries @param {string} query @param {string} [source] @param {string} [category] @param {boolean} [identified] */
 export function searchJoseon(entries, query, source = '', category = '', identified = false) {
   const q = query.trim()
-  const qHangul = stripHangulTones(q)
+  const qHangul = normalizeHangul(q)
   const folded = /[a-zà-ʯ]/i.test(q) ? foldQuery(plain(q)) : ''
   return entries.filter(entry =>
     (!source || entry.source === source)
@@ -37,7 +37,7 @@ export function searchJoseon(entries, query, source = '', category = '', identif
       || entry.text.includes(q)
       || entry.citation.includes(q)
       || entry.note?.includes(q)
-      || (entry.hangul && (entry.hangul.includes(q) || stripHangulTones(entry.hangul).includes(qHangul)))
+      || (entry.hangul && (entry.hangul.includes(q) || normalizeHangul(entry.hangul).includes(qHangul)))
       || entry.identifications.some(item =>
         item.spelling?.includes(q)
         || item.gloss?.includes(q)
