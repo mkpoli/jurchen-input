@@ -33,6 +33,7 @@ export const GROUPS = /** @type {const} */ ([
     label: 'nav.group.reference',
     pages: [
       { path: 'glossary', label: 'nav.glossary', hint: 'nav.glossary.hint' },
+      { path: 'joseon', label: 'nav.joseon', hint: 'nav.joseon.hint' },
       { path: 'khitan', label: 'nav.khitan', hint: 'nav.khitan.hint' },
     ],
   },

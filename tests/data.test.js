@@ -7,6 +7,7 @@ import { byCode, byCodePoint, byNumber, byReference, jurchenIn, nextLetters } fr
 import { foldQuery, foldReading, searchReadings } from '../app/lib/reading.js'
 import { buildChart, cellKey, rimeGroup, syllablesOf } from '../app/lib/syllables.js'
 import { groupIdentifications, searchGlossary } from '../app/lib/glossary.js'
+import { groupJoseonIdentifications, searchJoseon } from '../app/lib/joseon.js'
 import { indexShapes, parseShapes, rankShapes, SIZE } from '../app/lib/shape.js'
 
 const records = JSON.parse(gunzipSync(readFileSync('app/data/jurchen.json.gz')).toString())
@@ -285,5 +286,44 @@ describe('the glossary of the 金史', () => {
   test('sets the scholars who give one spelling together', () => {
     const entry = entries.find(item => item.head === '撒合輦')
     expect(groupIdentifications(entry).map(group => group.by.length)).toEqual([2])
+  })
+})
+
+describe('Jurchen records in Joseon sources', () => {
+  const entries = JSON.parse(readFileSync(new URL('../app/public/data/joseon-records.json', import.meta.url), 'utf8'))
+  /** @param {string} query @param {string} [source] @param {string} [category] @param {boolean} [identified] */
+  const heads = (query, source, category, identified) => searchJoseon(entries, query, source, category, identified).map(entry => entry.head)
+  test('holds every entry with its headword in its text', () => {
+    expect(entries.length).toBe(34)
+    expect(entries.every(entry => entry.text.includes(entry.head))).toBe(true)
+    expect(entries.every(entry => entry.citation.length > 0)).toBe(true)
+  })
+  test('every identification names a known character, its source and page', () => {
+    for (const item of entries.flatMap(entry => entry.identifications)) {
+      expect(item.source && item.page).toBeTruthy()
+      for (const char of item.spelling ?? '') expect(ix.entries.has(char)).toBe(true)
+    }
+  })
+  test('is found by Chinese, Hangul, Jurchen, citation, and reading', () => {
+    expect(heads('澗水')).toEqual(['飛羅'])
+    expect(heads('오랑캐')).toEqual(['兀良哈'])
+    expect(heads('투먼')).toEqual(['豆漫'])
+    expect(heads('오동')).toEqual(['斡東'])
+    expect(heads('퉁컨')).toEqual(['童巾'])
+    expect(heads('\u{18E3C}')).toEqual(['羅端'])
+    expect(heads('tumen')).toEqual(['豆漫', '移闌豆漫'])
+    expect(heads('bira')).toEqual(['飛羅'])
+    expect(heads('成宗實錄')).toEqual(['所乙古', '惡呼', '吪呿'])
+    expect(heads('zzz')).toEqual([])
+  })
+  test('narrows by source, category, and identification', () => {
+    expect(heads('', 'yongbieocheonga').length).toBe(8)
+    expect(heads('', 'sillok').length).toBe(26)
+    expect(heads('', '', 'lexical').length).toBe(15)
+    expect(heads('', '', '', true).length).toBe(8)
+  })
+  test('groups identifications sharing a part and spelling', () => {
+    const entry = entries.find(item => item.head === '奧屯')
+    expect(groupJoseonIdentifications(entry).map(group => group.by.length)).toEqual([2])
   })
 })

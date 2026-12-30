@@ -115,6 +115,13 @@ Surnames were looked up through [West’s index of the dictionary](https://www.b
 
 Three proposals are left out. Tamura Jitsuzō 田村實造 (「大金得勝陀頌碑の研究（上）」, 『東洋史研究』 2-5, 1937, p. 429) thinks 阿息保 may resemble a word on the stele whose first character he cannot read. Daoerji and Hexige set 粘罕 beside the word for heart and compare it with Manchu *niyaman* instead (p. 148), and say the sounds of 阿里喜 do not match (p. 144). Comparisons with Manchu alone, as many in Sun and Nie 2008, are left out too, since they name no Jurchen characters. Sun Bojun’s 《金代女真語》 (2004) was not consulted, so an entry without an identification may have one in print.
 
+## Jurchen records in Joseon sources
+
+`data/joseon_records/` holds two tables, joined by entry number and built into `app/public/data/joseon-records.json` by `scripts/build_joseon_records.py`.
+
+- **`entries.tsv`**: 34 Jurchen lexical glosses, toponyms, official titles, and clan names extracted verbatim from [『龍飛御天歌』卷第一](https://zh.wikisource.org/wiki/%E9%BE%8D%E9%A3%9B%E5%BE%A1%E5%A4%A9%E6%AD%8C/%E5%8D%B7%E7%AC%AC%E4%B8%80) (1447, preserving the original 訓民正音 Hangul transcriptions) and [『朝鮮王朝實錄』](https://zh.wikisource.org/wiki/%E6%9C%9D%E9%AE%AE%E7%8E%8B%E6%9C%9D%E5%AF%A6%E9%8C%84) (太祖實錄總序・四年十二月十四日, 世宗實錄地理志・咸吉道, 世祖實錄十三年, 成宗實錄二十二年, 燕山君日記三年, 中宗實錄十五年・二十三年, 宣祖實錄三十九年). Coverage of 『龍飛御天歌』 is currently limited to 卷第一 as transcribed on Chinese Wikisource.
+- **`identifications.tsv`**: cross-references from 8 entries to attested Unicode 18.0 Jurchen characters in `JurchenSources.txt` (Jin 1984) and Aisin-Gioro 2009b, with tentative links marked `uncertain`. Entries without an attested Jurchen script form carry no script column.
+
 ## Found, not used
 
 - Unicode code charts [U18E00](https://www.unicode.org/charts/PDF/U18E00.pdf), [U191A0](https://www.unicode.org/charts/PDF/U191A0.pdf): the embedded font is `ZHZKCHINjurcunicode`. [Unicode's font page](https://www.unicode.org/charts/fonts.html) says chart fonts may not be extracted or reused without the owner's licence.

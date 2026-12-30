@@ -47,6 +47,10 @@ export const PAGE_SEO = {
     title: 'Glossary of the 金史 — Jurchen Input',
     description: 'The 金國語解 at the end of the 金史: 125 Jurchen words explained in Chinese, with the Jurchen characters scholars identify them with.',
   },
+  joseon: {
+    title: 'Joseon Records — Jurchen Input',
+    description: 'Jurchen words, toponyms, titles, and clans preserved in the 龍飛御天歌 (1447) and 朝鮮王朝實錄, cross-referenced with attested Jurchen characters.',
+  },
   khitan: {
     title: 'Khitan and Jurchen — Jurchen Input',
     description: 'Nine Jurchen characters set beside their Khitan large script forms, and what the sources say of the four directions.',

@@ -25,6 +25,7 @@
   import Draw from './pages/Draw.svelte'
   import Transcribe from './pages/Transcribe.svelte'
   import Glossary from './pages/Glossary.svelte'
+  import Joseon from './pages/Joseon.svelte'
   import Khitan from './pages/Khitan.svelte'
   import About from './pages/About.svelte'
   import NotFound from './pages/NotFound.svelte'
@@ -50,7 +51,7 @@
   /** The phone's tab strip, scrolled to keep the current finder in view. @type {HTMLElement | null} */
   let tabs = $state(null)
   /** On a phone the strip holds the four finders a reader starts from; the rest wait in a sheet. */
-  const EXTRAS = new Set(['radicals', 'codes', 'syllables', 'transcribe', 'convert', 'glossary', 'khitan'])
+  const EXTRAS = new Set(['radicals', 'codes', 'syllables', 'transcribe', 'convert', 'glossary', 'joseon', 'khitan'])
   let menu = $state(false)
   /** @type {HTMLDialogElement | null} */
   let sheet = $state(null)
@@ -202,6 +203,7 @@
         {:else if route.page === 'convert'}<Convert />
         {:else if route.page === 'syllables'}<Syllables />
         {:else if route.page === 'glossary'}<Glossary />
+        {:else if route.page === 'joseon'}<Joseon />
         {:else if route.page === 'khitan'}<Khitan />
         {:else if route.page === 'about'}<About />
         {:else}<NotFound />{/if}
