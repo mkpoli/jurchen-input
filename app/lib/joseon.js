@@ -3,10 +3,10 @@
 import { foldQuery, foldReading } from './reading.js'
 
 /** @typedef {{ part: string, spelling?: string, reading?: string, gloss?: string, attested?: string, source: string, page: string, uncertain?: boolean }} JoseonIdentification */
-/** @typedef {{ n: number, source: 'yongbieocheonga' | 'sillok', citation: string, category: string, head: string, hangul?: string, text: string, note?: string, identifications: JoseonIdentification[] }} JoseonEntry */
+/** @typedef {{ n: number, source: 'yongbieocheonga' | 'sillok', citation: string, category: string, head: string, hangul?: string, zhAlt?: string, text: string, note?: string, identifications: JoseonIdentification[] }} JoseonEntry */
 
 export const JOSEON_SOURCES = /** @type {const} */ (['yongbieocheonga', 'sillok'])
-export const JOSEON_CATEGORIES = /** @type {const} */ (['lexical', 'toponym', 'title_clan'])
+export const JOSEON_CATEGORIES = /** @type {const} */ (['lexical', 'toponym', 'title_clan', 'person'])
 
 /** The entry's text cut at its headword, to set that apart. @param {JoseonEntry} entry */
 export function cutAtHead({ head, text }) {
@@ -36,6 +36,7 @@ export function searchJoseon(entries, query, source = '', category = '', identif
       || entry.head.includes(q)
       || entry.text.includes(q)
       || entry.citation.includes(q)
+      || entry.zhAlt?.includes(q)
       || entry.note?.includes(q)
       || (entry.hangul && (entry.hangul.includes(q) || normalizeHangul(entry.hangul).includes(qHangul)))
       || entry.identifications.some(item =>

@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / 'data/joseon_records'
 OUT = ROOT / 'app/public/data/joseon-records.json'
 SOURCES = ('yongbieocheonga', 'sillok')
-CATEGORIES = ('lexical', 'toponym', 'title_clan')
+CATEGORIES = ('lexical', 'toponym', 'title_clan', 'person')
 
 
 def table(name):
@@ -34,6 +34,7 @@ for row in table('entries'):
         'category': row['category'],
         'head': row['head'],
         **({'hangul': row['hangul']} if row['hangul'] else {}),
+        **({'zhAlt': row['zh_alt']} if row.get('zh_alt') else {}),
         'text': row['text'],
         **({'note': row['note']} if row['note'] else {}),
         'identifications': [],
