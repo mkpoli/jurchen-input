@@ -72,6 +72,7 @@
               <p class="ui-hint">
                 <span lang="zh-Hant">{entry.citation}</span>
                 <span class="cat">{t(`joseon.cat.${entry.category}`)}</span>
+                {#if entry.zhAlt}<span class="zh-alt">{t('joseon.zhAlt')} <span lang="zh-Hant">{entry.zhAlt}</span></span>{/if}
                 {#if entry.note}<span class="note" lang="zh-Hant">{entry.note}</span>{/if}
               </p>
             </div>
@@ -131,6 +132,7 @@
   .hangul{display:inline-block;white-space:nowrap;margin-inline-start:.5em;padding:0 5px;border:1px solid var(--ui-color-border);border-radius:var(--ui-radius-sm);font-size:var(--ui-text-sm);color:var(--ui-color-ink)}
   .said .ui-hint{margin:0;display:flex;flex-wrap:wrap;gap:0 var(--ui-space-sm)}
   .cat{color:var(--ui-color-ink-muted)}
+  .zh-alt [lang]{color:var(--ui-color-ink)}
   .note{color:var(--ui-color-ink-soft)}
   .identified{display:grid;gap:var(--ui-space-xs);min-inline-size:0}
   .identified > li{display:flex;align-items:flex-start;gap:var(--ui-space-sm)}
